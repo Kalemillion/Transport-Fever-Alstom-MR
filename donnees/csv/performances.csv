@@ -1,0 +1,39 @@
+﻿Data_ID;Train_Type;Parameter;Original_Value;Normalized_Value;Unit;Minimum_Estimated_Value;Maximum_Estimated_Value;Verification_Status;Confidence_Score;Source_ID;Page_Or_Timestamp;Notes
+MR3V-006;MR3V;Capacité à 4 voyageurs/m²;≈ 500;500;voyageurs;480;500;CONFIRMÉE;90;S001;p. 11;
+MR3V-007;MR3V;Part de places assises;≈ 20 %;20;%;15;22;CONFIRMÉE;80;S001;p. 11;Comptage exact non publié
+MR3V-008;MR3V;Vitesse maximale;110 km/h;110;km/h;110;110;CONFIRMÉE;97;S001;p. 11;
+MR3V-009;MR3V;Vitesse commerciale;55 à 65 km/h;60;km/h;55;65;CONFIRMÉE;90;S001;p. 11;
+MR3V-010;MR3V;Accélération annoncée aux exploitants;≈ 1,1 m/s²;1.1;m/s²;1.0;1.2;CONFIRMÉE;72;S005;p. 27;Instantanée ou moyenne : non précisé
+MR3V-011;MR3V;Freinage maximal annoncé;≈ 1,2 m/s²;1.2;m/s²;0.8;1.2;CONFIRMÉE;68;S005;p. 27;Le document cite aussi 0,8
+MR3V-012;MR3V;Masse à vide (VOM);≈ 100 t;100;t;95.0;105.0;CONFIRMÉE;82;S005;p. 27;Valeur 2019 arrondie
+MR3V-013;MR3V;Masse en charge (EL6);≈ 150 t;150;t;142.5;157.5;CONFIRMÉE;82;S005;p. 27;
+MR3V-014;MR3V;Charge maximale à l’essieu (EL6);≤ 14 t;14;t;;14;CONFIRMÉE;90;S001;p. 11;
+MR3V-015;MR3V;Captage;Pantographe sur caténaire (PAC);Pantographe, caténaire rigide;;;;CONFIRMÉE;95;S001;p. 11;
+MR3V-016;MR3V;Tension;1 500 V CC;1500;V;1500;1500;CONFIRMÉE;97;S001;p. 11;
+MR3V-017;MR3V;Nombre de pantographes;1 par motrice : voitures 1 et 3;2;;2;4;ESTIMÉE;60;V012;"56 s ; P005, P007";L’élévation MR3V de 2019 en dessine deux par motrice : CX08
+MR3V-018;MR3V;Puissance de traction;non publiée;;kW;;;INCONNUE;0;;;Voir fiche TF3 pour l’hypothèse de travail
+MR3V-019;MR3V;Patins de frein sur rail;visibles entre les roues;présents;;;;RECOUPÉE;72;V012;"65 s ; V005 157 s";"Courants de Foucault selon S013 ; nature non établie par l’image"
+MR6V-006;MR6V;Capacité à 4 voyageurs/m²;≈ 1000;1000;voyageurs;960;1000;CONFIRMÉE;90;S001;p. 11;
+MR6V-007;MR6V;Part de places assises;≈ 20 %;20;%;15;22;CONFIRMÉE;80;S001;p. 11;Comptage exact non publié
+MR6V-008;MR6V;Vitesse maximale;110 km/h;110;km/h;110;110;CONFIRMÉE;97;S001;p. 11;
+MR6V-009;MR6V;Vitesse commerciale;55 à 65 km/h;60;km/h;55;65;CONFIRMÉE;90;S001;p. 11;
+MR6V-010;MR6V;Accélération annoncée aux exploitants;≈ 1,1 m/s²;1.1;m/s²;1.0;1.2;CONFIRMÉE;72;S005;p. 27;Instantanée ou moyenne : non précisé
+MR6V-011;MR6V;Freinage maximal annoncé;≈ 1,2 m/s²;1.2;m/s²;0.8;1.2;CONFIRMÉE;68;S005;p. 27;Le document cite aussi 0,8
+MR6V-012;MR6V;Masse à vide (VOM);≈ 200 t;200;t;190.0;210.0;CONFIRMÉE;82;S005;p. 27;Valeur 2019 arrondie
+MR6V-013;MR6V;Masse en charge (EL6);≈ 300 t;300;t;285.0;315.0;CONFIRMÉE;82;S005;p. 27;
+MR6V-014;MR6V;Charge maximale à l’essieu (EL6);≤ 14 t;14;t;;14;CONFIRMÉE;90;S001;p. 11;
+MR6V-015;MR6V;Captage;Pantographe sur caténaire (PAC);Pantographe, caténaire rigide;;;;CONFIRMÉE;95;S001;p. 11;
+MR6V-016;MR6V;Tension;1 500 V CC;1500;V;1500;1500;CONFIRMÉE;97;S001;p. 11;
+MR6V-017;MR6V;Nombre de pantographes;1 par motrice : voitures 1, 3, 4 et 6;4;;2;8;MESURÉE;82;V012;"56 s ; P005, P007";L’élévation MR3V de 2019 en dessine deux par motrice : CX08
+MR6V-018;MR6V;Puissance de traction;non publiée;;kW;;;INCONNUE;0;;;Voir fiche TF3 pour l’hypothèse de travail
+MR6V-019;MR6V;Patins de frein sur rail;visibles entre les roues;présents;;;;RECOUPÉE;72;V012;"65 s ; V005 157 s";"Courants de Foucault selon S013 ; nature non établie par l’image"
+MRV-006;MRV;Capacité;350;350;voyageurs;250;498;CONTRADICTOIRE;85;S008;;498 (Wikipédia FR) correspond vraisemblablement à une densité plus élevée : CX02
+MRV-007;MRV;Places assises;54 ou 88;;places;54;88;CONTRADICTOIRE;35;S032;;CX03
+MRV-008;MRV;Vitesse maximale en service;100 km/h;100;km/h;100;100;CONFIRMÉE;92;S008;;
+MRV-009;MRV;Vitesse maximale technique;110 km/h;110;km/h;110;110;RECOUPÉE;90;S006;"p. 6 ; S015";
+MRV-010;MRV;Accélération et décélération de service;0,9 m/s²;0.9;m/s²;0.9;0.9;CONFIRMÉE;72;S006;p. 6;
+MRV-011;MRV;Effort de traction au démarrage;≈ 128 kN;128;kN;120;135;MESURÉE;62;S007;fig. 2;
+MRV-012;MRV;Puissance de motorisation;1 200 à 1 600 kW;1300;kW;1200;1600;CONFIRMÉE;62;S007;p. 8;Le texte écrit « MW », coquille manifeste
+MRV-013;MRV;Masse à vide;non publiée;78;t;70;95;HYPOTHÉTIQUE;28;S005+S006;;HYPOTHÈSE de travail
+MRV-014;MRV;Captage;troisième rail, captation par-dessous;frotteurs latéraux, pas de pantographe;;;;CONFIRMÉE;97;S009;S010, I-05;
+MRV-015;MRV;Tension;1 500 V CC;1500;V;1500;1500;CONFIRMÉE;97;S010;panneau visible sur P013;

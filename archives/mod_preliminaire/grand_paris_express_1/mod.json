@@ -1,0 +1,21 @@
+{
+    "modId": "grand_paris_express",
+    "revision": 1,
+    "cosmetic": false,
+    "visible": true,
+    "severityAdd": "None",
+    "severityRemove": "Warning",
+    "dependencies": null,
+    "incompatibilities": null,
+    "options": null,
+    "params": null,
+    "preRunScript": {
+        "fileName": ""
+    },
+    "runScript": {
+        "fileName": ""
+    },
+    "postRunScript": {
+        "fileName": ""
+    }
+}

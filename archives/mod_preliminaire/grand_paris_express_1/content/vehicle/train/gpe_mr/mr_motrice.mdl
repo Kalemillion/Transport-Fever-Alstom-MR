@@ -1,0 +1,1065 @@
+-- PRELIMINAIRE : jamais charge en jeu, maillages .msh et textures a produire. Genere par config_tf3.py
+function data()
+return {
+	boundingInfo = {
+		bbMin = { -9.5, -1.6, -0.1, },
+		bbMax = { 9.5, 1.6, 6.3, },
+	},
+	collider = {
+		type = "BOX",
+		params = {
+			halfExtents = { 9, 1.4, 1.87, },
+		},
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 2.07, 1, },
+	},
+	lods = {
+		{
+			node = {
+				children = {
+					{
+						materials = { "mat/gpe_mr_ext.mtl", },
+						mesh = "msh/mr_motrice/caisse_lod0.msh",
+						name = "caisse",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "mat/gpe_mr_int.mtl", },
+						mesh = "msh/mr_motrice/amenagement_lod0.msh",
+						name = "amenagement",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "mat/gpe_mr_int.mtl", },
+						mesh = "msh/mr_motrice/sieges_lod0.msh",
+						name = "sieges",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "mat/gpe_mr_ext.mtl", },
+						mesh = "msh/mr_motrice/toiture_lod0.msh",
+						name = "toiture",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "mat/gpe_mr_ext.mtl", },
+						mesh = "msh/mr_motrice/coffres_lod0.msh",
+						name = "coffres",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "mat/gpe_mr_soufflet.mtl", },
+						mesh = "msh/mr_motrice/demi_soufflet_ar_lod0.msh",
+						name = "demi_soufflet_ar",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "mat/gpe_mr_soufflet.mtl", },
+						mesh = "msh/mr_motrice/demi_soufflet_av_lod0.msh",
+						name = "demi_soufflet_av",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "mat/gpe_mr_ext.mtl", },
+						mesh = "msh/mr_motrice/pantographe_leve_lod0.msh",
+						name = "pantographe",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						children = {
+							{
+								materials = { "mat/gpe_mr_ext.mtl", },
+								mesh = "msh/gpe_mr_essieu_lod0.msh",
+								name = "bogie1_axe_a",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.195, 0, 0.43, 1, },
+							},
+							{
+								materials = { "mat/gpe_mr_ext.mtl", },
+								mesh = "msh/gpe_mr_essieu_lod0.msh",
+								name = "bogie1_axe_b",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.195, 0, 0.43, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", },
+						mesh = "msh/gpe_mr_bogie_moteur_lod0.msh",
+						name = "bogie1",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -6, 0, 0, 1, },
+					},
+					{
+						children = {
+							{
+								materials = { "mat/gpe_mr_ext.mtl", },
+								mesh = "msh/gpe_mr_essieu_lod0.msh",
+								name = "bogie2_axe_a",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.195, 0, 0.43, 1, },
+							},
+							{
+								materials = { "mat/gpe_mr_ext.mtl", },
+								mesh = "msh/gpe_mr_essieu_lod0.msh",
+								name = "bogie2_axe_b",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.195, 0, 0.43, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", },
+						mesh = "msh/gpe_mr_bogie_moteur_lod0.msh",
+						name = "bogie2",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 6, 0, 0, 1, },
+					},
+					{
+						animations = {
+							open_doors_left = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_left_av.ani",
+								},
+							},
+							close_doors_left = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_left_av.ani",
+								},
+							},
+							open_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_left_av.ani",
+								},
+							},
+							close_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_left_av.ani",
+								},
+							},
+						},
+						children = {
+							{
+								materials = { "mat/gpe_mr_vitre.mtl", },
+								mesh = "msh/gpe_mr_vantail_vitre_left_av_lod0.msh",
+								name = "porte1_left_av_vitre",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", "mat/gpe_mr_int.mtl", },
+						mesh = "msh/gpe_mr_vantail_left_av_lod0.msh",
+						name = "porte1_left_av",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.5312, 1.4, 0, 1, },
+					},
+					{
+						animations = {
+							open_doors_left = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_left_ar.ani",
+								},
+							},
+							close_doors_left = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_left_ar.ani",
+								},
+							},
+							open_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_left_ar.ani",
+								},
+							},
+							close_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_left_ar.ani",
+								},
+							},
+						},
+						children = {
+							{
+								materials = { "mat/gpe_mr_vitre.mtl", },
+								mesh = "msh/gpe_mr_vantail_vitre_left_ar_lod0.msh",
+								name = "porte1_left_ar_vitre",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", "mat/gpe_mr_int.mtl", },
+						mesh = "msh/gpe_mr_vantail_left_ar_lod0.msh",
+						name = "porte1_left_ar",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -6.4688, 1.4, 0, 1, },
+					},
+					{
+						animations = {
+							open_doors_right = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_right_av.ani",
+								},
+							},
+							close_doors_right = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_right_av.ani",
+								},
+							},
+							open_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_right_av.ani",
+								},
+							},
+							close_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_right_av.ani",
+								},
+							},
+						},
+						children = {
+							{
+								materials = { "mat/gpe_mr_vitre.mtl", },
+								mesh = "msh/gpe_mr_vantail_vitre_right_av_lod0.msh",
+								name = "porte1_right_av_vitre",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", "mat/gpe_mr_int.mtl", },
+						mesh = "msh/gpe_mr_vantail_right_av_lod0.msh",
+						name = "porte1_right_av",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.5312, -1.4, 0, 1, },
+					},
+					{
+						animations = {
+							open_doors_right = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_right_ar.ani",
+								},
+							},
+							close_doors_right = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_right_ar.ani",
+								},
+							},
+							open_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_right_ar.ani",
+								},
+							},
+							close_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_right_ar.ani",
+								},
+							},
+						},
+						children = {
+							{
+								materials = { "mat/gpe_mr_vitre.mtl", },
+								mesh = "msh/gpe_mr_vantail_vitre_right_ar_lod0.msh",
+								name = "porte1_right_ar_vitre",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", "mat/gpe_mr_int.mtl", },
+						mesh = "msh/gpe_mr_vantail_right_ar_lod0.msh",
+						name = "porte1_right_ar",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -6.4688, -1.4, 0, 1, },
+					},
+					{
+						animations = {
+							open_doors_left = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_left_av.ani",
+								},
+							},
+							close_doors_left = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_left_av.ani",
+								},
+							},
+							open_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_left_av.ani",
+								},
+							},
+							close_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_left_av.ani",
+								},
+							},
+						},
+						children = {
+							{
+								materials = { "mat/gpe_mr_vitre.mtl", },
+								mesh = "msh/gpe_mr_vantail_vitre_left_av_lod0.msh",
+								name = "porte2_left_av_vitre",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", "mat/gpe_mr_int.mtl", },
+						mesh = "msh/gpe_mr_vantail_left_av_lod0.msh",
+						name = "porte2_left_av",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.4688, 1.4, 0, 1, },
+					},
+					{
+						animations = {
+							open_doors_left = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_left_ar.ani",
+								},
+							},
+							close_doors_left = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_left_ar.ani",
+								},
+							},
+							open_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_left_ar.ani",
+								},
+							},
+							close_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_left_ar.ani",
+								},
+							},
+						},
+						children = {
+							{
+								materials = { "mat/gpe_mr_vitre.mtl", },
+								mesh = "msh/gpe_mr_vantail_vitre_left_ar_lod0.msh",
+								name = "porte2_left_ar_vitre",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", "mat/gpe_mr_int.mtl", },
+						mesh = "msh/gpe_mr_vantail_left_ar_lod0.msh",
+						name = "porte2_left_ar",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.4688, 1.4, 0, 1, },
+					},
+					{
+						animations = {
+							open_doors_right = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_right_av.ani",
+								},
+							},
+							close_doors_right = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_right_av.ani",
+								},
+							},
+							open_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_right_av.ani",
+								},
+							},
+							close_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_right_av.ani",
+								},
+							},
+						},
+						children = {
+							{
+								materials = { "mat/gpe_mr_vitre.mtl", },
+								mesh = "msh/gpe_mr_vantail_vitre_right_av_lod0.msh",
+								name = "porte2_right_av_vitre",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", "mat/gpe_mr_int.mtl", },
+						mesh = "msh/gpe_mr_vantail_right_av_lod0.msh",
+						name = "porte2_right_av",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.4688, -1.4, 0, 1, },
+					},
+					{
+						animations = {
+							open_doors_right = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_right_ar.ani",
+								},
+							},
+							close_doors_right = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_right_ar.ani",
+								},
+							},
+							open_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_right_ar.ani",
+								},
+							},
+							close_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_right_ar.ani",
+								},
+							},
+						},
+						children = {
+							{
+								materials = { "mat/gpe_mr_vitre.mtl", },
+								mesh = "msh/gpe_mr_vantail_vitre_right_ar_lod0.msh",
+								name = "porte2_right_ar_vitre",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", "mat/gpe_mr_int.mtl", },
+						mesh = "msh/gpe_mr_vantail_right_ar_lod0.msh",
+						name = "porte2_right_ar",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.4688, -1.4, 0, 1, },
+					},
+					{
+						animations = {
+							open_doors_left = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_left_av.ani",
+								},
+							},
+							close_doors_left = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_left_av.ani",
+								},
+							},
+							open_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_left_av.ani",
+								},
+							},
+							close_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_left_av.ani",
+								},
+							},
+						},
+						children = {
+							{
+								materials = { "mat/gpe_mr_vitre.mtl", },
+								mesh = "msh/gpe_mr_vantail_vitre_left_av_lod0.msh",
+								name = "porte3_left_av_vitre",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", "mat/gpe_mr_int.mtl", },
+						mesh = "msh/gpe_mr_vantail_left_av_lod0.msh",
+						name = "porte3_left_av",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 6.4688, 1.4, 0, 1, },
+					},
+					{
+						animations = {
+							open_doors_left = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_left_ar.ani",
+								},
+							},
+							close_doors_left = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_left_ar.ani",
+								},
+							},
+							open_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_left_ar.ani",
+								},
+							},
+							close_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_left_ar.ani",
+								},
+							},
+						},
+						children = {
+							{
+								materials = { "mat/gpe_mr_vitre.mtl", },
+								mesh = "msh/gpe_mr_vantail_vitre_left_ar_lod0.msh",
+								name = "porte3_left_ar_vitre",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", "mat/gpe_mr_int.mtl", },
+						mesh = "msh/gpe_mr_vantail_left_ar_lod0.msh",
+						name = "porte3_left_ar",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 5.5312, 1.4, 0, 1, },
+					},
+					{
+						animations = {
+							open_doors_right = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_right_av.ani",
+								},
+							},
+							close_doors_right = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_right_av.ani",
+								},
+							},
+							open_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_right_av.ani",
+								},
+							},
+							close_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_right_av.ani",
+								},
+							},
+						},
+						children = {
+							{
+								materials = { "mat/gpe_mr_vitre.mtl", },
+								mesh = "msh/gpe_mr_vantail_vitre_right_av_lod0.msh",
+								name = "porte3_right_av_vitre",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", "mat/gpe_mr_int.mtl", },
+						mesh = "msh/gpe_mr_vantail_right_av_lod0.msh",
+						name = "porte3_right_av",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 6.4688, -1.4, 0, 1, },
+					},
+					{
+						animations = {
+							open_doors_right = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_right_ar.ani",
+								},
+							},
+							close_doors_right = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_right_ar.ani",
+								},
+							},
+							open_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/open_right_ar.ani",
+								},
+							},
+							close_all_doors = {
+								type = "FILE_REF",
+								params = {
+									id = "ani/close_right_ar.ani",
+								},
+							},
+						},
+						children = {
+							{
+								materials = { "mat/gpe_mr_vitre.mtl", },
+								mesh = "msh/gpe_mr_vantail_vitre_right_ar_lod0.msh",
+								name = "porte3_right_ar_vitre",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "mat/gpe_mr_ext.mtl", "mat/gpe_mr_int.mtl", },
+						mesh = "msh/gpe_mr_vantail_right_ar_lod0.msh",
+						name = "porte3_right_ar",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 5.5312, -1.4, 0, 1, },
+					},
+					{
+						materials = { "mat/gpe_mr_vitre.mtl", },
+						mesh = "msh/mr_motrice/baies_lod0.msh",
+						name = "vitres",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 0,
+			visibleTo = 100,
+		},
+		{
+			node = {
+				children = {
+					{
+						materials = { "mat/gpe_mr_ext.mtl", },
+						mesh = "msh/mr_motrice/voiture_lod1.msh",
+						name = "lod1",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 100,
+			visibleTo = 400,
+		},
+		{
+			node = {
+				children = {
+					{
+						materials = { "mat/gpe_mr_ext.mtl", },
+						mesh = "msh/mr_motrice/voiture_lod2.msh",
+						name = "lod2",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 400,
+			visibleTo = 1600,
+		},
+	},
+	metadata = {
+		availability = {
+			yearFrom = 2027,
+			yearTo = 0,
+		},
+		cost = {
+			price = -1,
+		},
+		description = {
+			name = _("mr_motrice_name"),
+			description = _("mr_motrice_desc"),
+		},
+		emissions = {
+			noise = {
+				score = 35,
+			},
+			pollution = {
+				score = 0,
+			},
+		},
+		extent = {
+			bbMin = { -9, -1.4, 0, },
+			bbMax = { 9, 1.4, 3.94, },
+		},
+		landVehicle = {
+			brakeDeceleration = 2.5,
+			curveSpeedScale = 1,
+			engines = {
+				{
+					type = "ELECTRIC",
+					power = 600,
+					tractiveEffort = 60,
+				},
+			},
+			friction = 0.02,
+			topSpeed = 30.556,
+			weightEmpty = 33400,
+			weightMaxPayload = 16700,
+		},
+		lightSourceList = {
+			lights = {
+				{
+					type = "CYLINDRICAL",
+					mode = "LIGHT",
+					meshId = "amenagement",
+					lightId = "",
+					mask = 32,
+					invertMask = false,
+					backFaceLit = true,
+					color = { 1, 0.97, 0.93, },
+					strength = 1.387,
+					radius = 4,
+					length = 11.02,
+					angleMin = 9,
+					angleMax = 179,
+					visibleFrom = -1,
+					visibleTo = 200,
+					fadeOutStart = 120,
+					transf = { 1, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 0, 0, 0.589, 3.225, 1, },
+				},
+				{
+					type = "CYLINDRICAL",
+					mode = "LIGHT",
+					meshId = "amenagement",
+					lightId = "",
+					mask = 32,
+					invertMask = false,
+					backFaceLit = true,
+					color = { 1, 0.97, 0.93, },
+					strength = 0.404,
+					radius = 1.1,
+					length = 8,
+					angleMin = 9,
+					angleMax = 179,
+					visibleFrom = -1,
+					visibleTo = 60,
+					fadeOutStart = 36,
+					transf = { 1, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 0, 0, 1.12, 1.5, 1, },
+				},
+				{
+					type = "CYLINDRICAL",
+					mode = "LIGHT",
+					meshId = "amenagement",
+					lightId = "",
+					mask = 32,
+					invertMask = false,
+					backFaceLit = true,
+					color = { 1, 0.97, 0.93, },
+					strength = 1.387,
+					radius = 4,
+					length = 11.02,
+					angleMin = 9,
+					angleMax = 179,
+					visibleFrom = -1,
+					visibleTo = 200,
+					fadeOutStart = 120,
+					transf = { 1, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 0, 0, -0.589, 3.225, 1, },
+				},
+				{
+					type = "CYLINDRICAL",
+					mode = "LIGHT",
+					meshId = "amenagement",
+					lightId = "",
+					mask = 32,
+					invertMask = false,
+					backFaceLit = true,
+					color = { 1, 0.97, 0.93, },
+					strength = 0.404,
+					radius = 1.1,
+					length = 8,
+					angleMin = 9,
+					angleMax = 179,
+					visibleFrom = -1,
+					visibleTo = 60,
+					fadeOutStart = 36,
+					transf = { 1, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 0, 0, -1.12, 1.5, 1, },
+				},
+				{
+					type = "CYLINDRICAL",
+					mode = "LIGHT",
+					meshId = "amenagement",
+					lightId = "",
+					mask = 32,
+					invertMask = false,
+					backFaceLit = true,
+					color = { 1, 0.97, 0.93, },
+					strength = 0.481,
+					radius = 2.4,
+					length = 2.4,
+					angleMin = 9,
+					angleMax = 179,
+					visibleFrom = -1,
+					visibleTo = 100,
+					fadeOutStart = 60,
+					transf = { 1, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 0, -9, 0, 3, 1, },
+				},
+				{
+					type = "CYLINDRICAL",
+					mode = "LIGHT",
+					meshId = "amenagement",
+					lightId = "",
+					mask = 32,
+					invertMask = false,
+					backFaceLit = true,
+					color = { 1, 0.97, 0.93, },
+					strength = 0.481,
+					radius = 2.4,
+					length = 2.4,
+					angleMin = 9,
+					angleMax = 179,
+					visibleFrom = -1,
+					visibleTo = 100,
+					fadeOutStart = 60,
+					transf = { 1, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 0, 9, 0, 3, 1, },
+				},
+			},
+		},
+		maintenance = {
+			lifespan = 14600,
+			runningCosts = -1,
+		},
+		railVehicle = {
+			config = {
+				axles = { "bogie1_axe_a", "bogie1_axe_b", "bogie2_axe_a", "bogie2_axe_b", },
+				fakeBogies = {
+					{  },
+					{
+						{
+							group = "lod1",
+							offset = 0,
+							position = -6,
+						},
+						{
+							group = "lod1",
+							offset = 0,
+							position = 6,
+						},
+					},
+					{
+						{
+							group = "lod2",
+							offset = 0,
+							position = -6,
+						},
+						{
+							group = "lod2",
+							offset = 0,
+							position = 6,
+						},
+					},
+				},
+			},
+		},
+		seatProvider = {
+			crewModels = {  },
+			drivingLicense = "RAIL",
+			seats = {
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, -4.355, 0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, -3.845, 0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, -3.335, 0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4.44, -0.54, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4.44, -1.04, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -3.36, -0.54, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -3.36, -1.04, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.64, -0.54, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.64, -1.04, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.56, -0.54, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.56, -1.04, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, 3.335, -0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, 3.845, -0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, 4.355, -0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.56, 0.54, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.56, 1.04, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 2.64, 0.54, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 2.64, 1.04, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 3.36, 0.54, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 3.36, 1.04, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 4.44, 0.54, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 4.44, 1.04, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, -7.68, 0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, -7.68, -0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, -8.19, 0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, -8.19, -0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 7.68, 0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, 7.68, -0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 8.19, 0.965, 1.105, 1, },
+				},
+				{
+					animation = "sitting",
+					group = "caisse",
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, 8.19, -0.965, 1.105, 1, },
+				},
+			},
+		},
+		soundConfig = {
+			soundSet = {
+				name = "::/vehicle/train/shared/sound/train_electric_modern.snd",
+			},
+		},
+		transformatorConfig = {
+			skipFromLod = 2,
+			transformator = {
+				name = "::/vehicle/train/shared/default_train.trf",
+			},
+		},
+		transportVehicle = {
+			carrier = "RAIL",
+			comfortFactor = 0.5,
+			compartments = {
+				{
+					loadConfigs = {
+						{
+							cargoEntry = {
+								capacity = 167,
+								cargoTypeSet = {
+									cargoClassesIncluded = { "PASSENGERS", },
+									cargoClassesExcluded = {  },
+									cargoTypesIncluded = {  },
+									cargoTypesExcluded = {  },
+								},
+								loadIndicator = "",
+								seats = {  },
+							},
+							toHide = {  },
+						},
+					},
+				},
+			},
+			departureDelay = 4100,
+			engineTransportModes = { "ELECTRIC_TRAIN", },
+			entrances = {
+				{
+					path = {
+						{ -6, 3, 1.1, },
+						{ -6, 0, 1.1, },
+					},
+				},
+				{
+					path = {
+						{ -6, -3, 1.1, },
+						{ -6, 0, 1.1, },
+					},
+				},
+				{
+					path = {
+						{ 0, 3, 1.1, },
+						{ 0, 0, 1.1, },
+					},
+				},
+				{
+					path = {
+						{ 0, -3, 1.1, },
+						{ 0, 0, 1.1, },
+					},
+				},
+				{
+					path = {
+						{ 6, 3, 1.1, },
+						{ 6, 0, 1.1, },
+					},
+				},
+				{
+					path = {
+						{ 6, -3, 1.1, },
+						{ 6, 0, 1.1, },
+					},
+				},
+			},
+			filterTags = {  },
+			loadSpeed = 6,
+			multipleUnitOnly = true,
+			reversible = true,
+			transportModes = { "TRAIN", "ELECTRIC_TRAIN", },
+		},
+	},
+	version = 2,
+}
+end

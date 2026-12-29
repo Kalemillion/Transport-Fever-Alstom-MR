@@ -1,0 +1,97 @@
+{
+ "note": "Caméras des photos intérieures de la MRV. Point de la voiture = (sens*x + decalage_x, sens*y, z) ; z depuis le rail, plancher à 1,10 m.",
+ "cameras": {
+  "P011": {
+   "voiture": "E",
+   "sens": -1,
+   "decalage_x": 0,
+   "taille": [
+    3000,
+    2000
+   ],
+   "focale_px": 2190.8,
+   "position": [
+    0.5317,
+    0.5741,
+    2.7387
+   ],
+   "lacet_tangage_roulis_deg": [
+    -37.075,
+    -17.795,
+    0.959
+   ],
+   "distorsion": -0.0744,
+   "ecart_px": 5.4,
+   "note": "travée arrière de la motrice, vers l’intercirculation"
+  },
+  "P012": {
+   "voiture": "E",
+   "sens": -1,
+   "decalage_x": -7.49,
+   "taille": [
+    3000,
+    2000
+   ],
+   "focale_px": 2645.5,
+   "position": [
+    -3.6802,
+    0.6578,
+    2.6567
+   ],
+   "lacet_tangage_roulis_deg": [
+    -8.876,
+    -6.077,
+    0.448
+   ],
+   "distorsion": -0.0047,
+   "ecart_px": 5.5,
+   "note": "motrice M4005-3, vers la remorque"
+  },
+  "P013": {
+   "voiture": "R",
+   "sens": 1,
+   "decalage_x": 0,
+   "taille": [
+    3000,
+    2000
+   ],
+   "focale_px": 2574.9,
+   "position": [
+    -4.7814,
+    -0.7582,
+    2.8059
+   ],
+   "lacet_tangage_roulis_deg": [
+    19.294,
+    -3.642,
+    -0.332
+   ],
+   "distorsion": -0.0087,
+   "ecart_px": 4.2,
+   "note": "remorque R4005-2 (numéro lu sur la photo)"
+  },
+  "I19": {
+   "voiture": "E",
+   "sens": 1,
+   "decalage_x": 0,
+   "taille": [
+    3000,
+    2000
+   ],
+   "focale_px": 1263.5,
+   "position": [
+    0.8332,
+    0.3851,
+    2.0764
+   ],
+   "lacet_tangage_roulis_deg": [
+    -6.673,
+    -10.146,
+    0.068
+   ],
+   "distorsion": -0.1672,
+   "ecart_px": 3.6,
+   "note": "photo Alstom, mesure seulement : ni copiée ni redistribuée"
+  }
+ }
+}

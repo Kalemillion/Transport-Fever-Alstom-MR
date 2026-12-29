@@ -1,0 +1,45 @@
+{
+ "mr_extremite": {
+  "triangles": 55506,
+  "longueur": 18,
+  "mailles": 42
+ },
+ "mr_motrice": {
+  "triangles": 44947,
+  "longueur": 18,
+  "mailles": 38
+ },
+ "mr_remorque": {
+  "triangles": 44146,
+  "longueur": 18,
+  "mailles": 37
+ },
+ "mrv_extremite": {
+  "triangles": 50988,
+  "longueur": 15.635,
+  "mailles": 40
+ },
+ "mrv_remorque": {
+  "triangles": 38439,
+  "longueur": 14.85,
+  "mailles": 36
+ },
+ "MR3V": {
+  "triangles": 155158,
+  "longueur": 54,
+  "voitures": 3,
+  "mailles": 58
+ },
+ "MR6V": {
+  "triangles": 289198,
+  "longueur": 108,
+  "voitures": 6,
+  "mailles": 74
+ },
+ "MRV": {
+  "triangles": 140415,
+  "longueur": 46.12,
+  "voitures": 3,
+  "mailles": 56
+ }
+}

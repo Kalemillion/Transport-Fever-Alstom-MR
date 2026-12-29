@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sound simulator</title>
+<style>
+:root{--bg:#14181b;--panel:#1c2226;--line:#2c353a;--text:#e6ecee;--dim:#93a1a7;--mint:#6eca97;--amber:#e8a94a;--blue:#7fb4e0;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.4 "Segoe UI",system-ui,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:16px}h1{font-size:16px;font-weight:600;margin:0}h2{font-size:13px;font-weight:600;margin:0 0 8px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button,select{background:#263035;color:var(--text);border:1px solid #3a464c;border-radius:6px;padding:6px 10px;font:inherit;cursor:pointer}button:hover{background:#303c42}
+button.on{background:var(--mint);border-color:var(--mint);color:#0e1a13}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.desk{display:grid;grid-template-columns:170px 1fr 270px;gap:18px;align-items:stretch}.speed{font-size:64px;line-height:1;font-weight:300;font-variant-numeric:tabular-nums}.dim{color:var(--dim)}
+canvas{width:100%;height:150px;display:block}.bar{height:8px;border-radius:4px;background:#0f1315;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--mint)}
+label.s{display:grid;grid-template-columns:96px 1fr 62px;gap:8px;align-items:center;margin:4px 0}label.s output{text-align:right;font-variant-numeric:tabular-nums;color:var(--dim)}input[type=range]{width:100%;accent-color:var(--mint)}
+.cols>*,.desk>*{min-width:0}.cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:12px;margin-top:12px;align-items:start}.g{border-top:1px solid var(--line);padding:9px 0}.g:first-of-type{border-top:0}
+.gh,.t{display:grid;grid-template-columns:minmax(130px,1fr) 70px 200px 110px 68px;gap:10px;align-items:center}.gh{font-weight:600}.t{padding:3px 0 0 14px;color:#c6d0d4;font-size:13px}.t.off{color:#74838a}
+.pick{display:flex;gap:3px}.pick select{flex:1;min-width:0;padding:4px 6px}.pick button,.ms button{padding:4px 8px}.ms{display:flex;gap:4px}.ev>*{min-width:0}.ev{display:grid;grid-template-columns:84px 1fr 74px;gap:8px;align-items:center;margin:6px 0}.ev>button{text-align:left}
+#go{position:fixed;inset:0;background:#14181bee;display:grid;place-items:center;text-align:center;z-index:2}#go button{font-size:18px;padding:14px 28px}kbd{border:1px solid #3a464c;border-radius:4px;padding:0 5px;font:12px inherit}
+@media(max-width:1080px){.cols{grid-template-columns:minmax(0,1fr)}}@media(max-width:760px){.desk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.gh,.t{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.t{padding-left:0}}
+</style></head><body><div id="go"><div><h1 class="nm" style="font-size:24px;margin-bottom:16px">Sound simulator</h1><button id="start">Start</button><p class="dim" id="load">Loads the sounds, then runs from station to station.</p></div></div>
+<main><div class="top"><h1 class="nm">Sound simulator</h1><div class="row"><span id="msg" class="dim"></span><button id="save">Save mix</button><button id="reset">Reset mix</button></div></div>
+<section class="panel desk"><div><div class="speed" id="v">0</div><div class="dim">km/h</div><p id="state" style="margin:14px 0 6px">Stopped</p><div class="dim" id="next"></div><div class="dim" id="now"></div></div>
+<div><canvas id="chart"></canvas><div class="row dim" style="font-size:12px;gap:16px;margin-top:4px"><span>Last 60 s:</span><span style="color:var(--text)">speed</span><span style="color:var(--mint)">power</span><span style="color:var(--amber)">braking</span></div></div>
+<div><div class="row" style="margin-bottom:8px"><button id="auto" class="on" style="flex:1">Automatic run</button><button id="lim" title="Line limit or design limit">Limit</button></div>
+<label class="s" style="grid-template-columns:96px 1fr">Run<select id="run"><option value="normal">Normal acceleration</option><option value="slow">Slow acceleration</option><option value="both">Alternate</option></select></label>
+<label class="s" id="trainrow" style="grid-template-columns:96px 1fr">Vehicle<select id="train"><option value="real">Real vehicle</option><option value="game">As in the game (empty)</option></select></label>
+<label class="s">Controller<input type="range" id="ctl" min="-100" max="100" value="0" step="5"><output id="ctlo">Coast</output></label>
+<label class="s">Curve<input type="range" id="curve" min="0" max="47" value="0" step="1"><output id="curveo">Straight</output></label>
+<label class="s">Camera<input type="range" id="cam" min="5" max="150" value="15"><output id="camo">15 m</output></label>
+<label class="s">Volume<input type="range" id="master" min="0" max="100" value="70"><output id="mastero">70 %</output></label>
+<div class="dim" style="font-size:12px;margin-top:6px"><kbd>↑</kbd> power <kbd>↓</kbd> brake <kbd>Space</kbd> coast <kbd>D</kbd> doors <kbd>H</kbd> horn <kbd>A</kbd> auto</div></div></section>
+<div class="cols"><section class="panel"><h2>Tracks</h2><div id="mix"></div></section>
+<div><section class="panel"><h2>One-shot sounds</h2><div id="evs"></div></section>
+<section class="panel" style="margin-top:12px"><h2>Compare with real recordings</h2><div class="dim" style="margin-bottom:6px">Mutes the simulator while playing.</div><div id="real"></div></section>
+<section class="panel" style="margin-top:12px"><h2>Train</h2><label class="s">Acceleration<input type="range" id="acc" min="40" max="150" value="83"><output id="acco"></output></label><label class="s">Braking<input type="range" id="brk" min="40" max="200" value="80"><output id="brko"></output></label><label class="s" title="Only for the vehicle as in the game: the sounds follow the speed times this number. Lower = slower climb, lower pitch. Saved with the mix.">Sound scale<input type="range" id="scale" min="20" max="120" value="100"><output id="scaleo"></output></label><label class="s" title="The same for the tracks driven by braking. Saved with the mix.">Brake scale<input type="range" id="bscale" min="15" max="120" value="100"><output id="bscaleo"></output></label><label class="s">Slow climb<input type="range" id="slow" min="8" max="50" value="19"><output id="slowo"></output></label><label class="s">Curve squeal<input type="range" id="sqc" min="0" max="100" step="5" value="30"><output id="sqco"></output></label><label class="s">Rail joints<input type="range" id="joint" min="20" max="300" step="10" value="100"><output id="jointo"></output></label></section></div></div></main>
+<script src="data/list.js"></script><script>
+'use strict';const $=i=>document.getElementById(i),C=CONFIG,TOP=C.top_kmh,clamp=(x,a,b)=>Math.min(Math.max(x,a),b);
+// ---- same functions as the game (audioutil.lua, soundset_default.script)
+const mapClamp=(x,a,b,c,d)=>a===b?c:c+(d-c)*clamp((x-a)/(b-a),0,1);
+function curve(n,x){if(n.length<2)return n[0][1];let a,b;for(let i=1;i<n.length;i++){a=n[i-1];b=n[i];if(x<=b[0])break}return mapClamp(x,a[0],b[0],a[1],b[1])}
+// all vehicle facts come from CONFIG (soundset.json, packed into data/list.js by build_sim.py)
+document.title=C.name+' sound simulator';document.querySelectorAll('.nm').forEach(e=>e.textContent=document.title);
+const Q=C.squeal||{gain:0,chance:[[0,0]],percent:0,run_radius_m:0};  // chance: [curvature 1/m, share of the "Curve squeal" slider], per 100 m of curve
+function brakeFn(v,d,mx){if(d<=.1)return 0;const g=Math.sqrt(Math.min(d/5,1));return mapClamp(v,2*(g+1),4*(g+1),1,0)*mapClamp(v,0,1,0,1)*g*mx}
+// ---- tracks: gain curve on km/h, times a second curve (mul) on power (0-1) or braking (m/s2). Pitch follows speed / ref, or a pitch curve on km/h, or is fixed.
+const FN={brake:g=>s=>brakeFn(s.v,s.dec,g.max_gain??1),squeal:()=>s=>s.sq*Q.gain,compressor:()=>s=>s.comp*.6};
+const GROUPS=C.groups.map(g=>({ref:15,...g})),ROLE={doors_open:'doors_open',doors_close:'doors_close',brake_release:'brake_release',horn:'horn',clack:'clack',...C.roles};
+const EV=(C.events||[]).filter(e=>LIST.some(x=>x.slot==e.slot)).map(e=>[e.slot,e.name,e.volume??.8,e.ref??15]),REAL=(C.compare||[]).filter(e=>LIST.some(x=>x.slot==e.slot)).map(e=>[e.slot,e.name]);
+const BY={};LIST.forEach(x=>(BY[x.slot]??=[]).push(x));const ID=Object.fromEntries(LIST.map(x=>[x.id,x]));
+let K={};try{K=JSON.parse(localStorage[C.key]||'{}')}catch(e){}  // keep/reject marks of samples/review.html
+const mark=x=>K[x.file.replace('samples/','')]||'';const first=s=>(BY[s].find(x=>mark(x)=='keep')||BY[s].find(x=>x.best)||BY[s].find(x=>mark(x)!='reject')||BY[s][0]).id;
+const pairs=p=>{for(const t of GROUPS.flatMap(g=>g.tracks))if(t.with&&BY[t.slot]&&p[t.with]){const x=BY[t.slot].find(x=>x.label==ID[p[t.with]].label);if(x)p[t.slot]=x.id}return p};  // both parts of one recording stay together
+const fresh=()=>({pick:pairs(Object.fromEntries(Object.keys(BY).map(s=>[s,first(s)]))),vol:{...Object.fromEntries(GROUPS.map(g=>[g.id,1])),...Object.fromEntries(EV.map(e=>[e[0],e[2]])),...MIXVOL},mute:{},solo:{},comp:'auto'});
+let M=fresh();try{const o=JSON.parse(localStorage[C.key+'sim']||'null');if(o){for(const k of['pick','vol','mute','solo'])Object.assign(M[k],o[k]);M.comp=o.comp||'auto';for(const s in M.pick)if(!BY[s])delete M.pick[s];else if(!ID[M.pick[s]]||ID[M.pick[s]].slot!=s)M.pick[s]=first(s);pairs(M.pick)}}catch(e){}
+const keep=()=>{try{localStorage[C.key+'sim']=JSON.stringify(M)}catch(e){}};
+// ---- audio
+let ac,out,bus,realBus,meter,B={},wait={};const T=[];
+window.SND=(id,b)=>{const s=atob(b),u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);ac.decodeAudioData(u.buffer).then(x=>{B[id]=x;wait[id].ok(x)},wait[id].no)};
+function get(id){if(!wait[id]){const w=wait[id]={};w.p=new Promise((a,b)=>{w.ok=a;w.no=b});const e=document.createElement('script');e.src='data/'+id+'.js';e.onerror=()=>w.no(Error(id));document.head.append(e);w.p.catch(()=>{$('msg').textContent='Could not load '+id;delete wait[id]});w.p.then(()=>e.remove(),()=>e.remove())}return wait[id].p}
+GROUPS.forEach(g=>g.tracks.filter(t=>BY[t.slot]).forEach(t=>T.push({g,slot:t.slot,name:t.name,gc:t.gain,fn:(t.fn||g.fn)&&FN[t.fn||g.fn](g),fix:t.fixed,pc:t.pitch,mul:t.mul||g.mul,with:t.with,gain:0,pitch:1})));
+async function setTrack(t){const id=M.pick[t.slot],b=await get(id).catch(()=>0);if(!b||M.pick[t.slot]!=id||t.id==id)return;const now=ac.currentTime;if(t.src){t.x.gain.setTargetAtTime(0,now,.02);t.src.stop(now+.2)}
+ t.id=id;t.src=ac.createBufferSource();t.src.buffer=b;t.src.loop=true;t.x=ac.createGain();t.x.gain.setValueAtTime(0,now);t.x.gain.setTargetAtTime(1,now,.02);t.src.connect(t.x).connect(t.out);t.src.start(now,Math.random()*b.duration)}
+const live=new Set();
+async function fire(slot,gain=1,pitch=1){if(!BY[slot])return 0;let id=M.pick[slot];if(slot==ROLE.clack)id=BY[slot][Math.random()*BY[slot].length|0].id;const e=EV.find(e=>e[0]==slot);if(!e)return 0;if(M.mute[slot]||soloed()&&!M.solo[slot])return ID[id].len;
+ const b=B[id]||await get(id).catch(()=>0);if(!b)return 0;const s=ac.createBufferSource(),g=ac.createGain();s.buffer=b;s.playbackRate.value=pitch;g.gain.value=gain*M.vol[slot]*far(e[3]);s.connect(g).connect(bus);s.start();S.fired.push([slot,S.t]);live.add(slot);s.onended=()=>live.delete(slot);return b.duration}
+const soloed=()=>Object.values(M.solo).some(Boolean),far=ref=>Math.min(1,ref/+$('cam').value);
+let realSrc;async function playReal(slot,btn){if(realSrc){const o=realSrc;realSrc=null;o.s.stop();if(o.slot==slot)return}const b=await get(M.pick[slot]).catch(()=>0);if(!b)return;const s=ac.createBufferSource();s.buffer=b;s.connect(realBus);const me=realSrc={s,slot};s.start();btn.classList.add('on');bus.gain.setTargetAtTime(0,ac.currentTime,.05);s.onended=()=>{btn.classList.remove('on');if(realSrc===me)realSrc=null;if(!realSrc)bus.gain.setTargetAtTime(1,ac.currentTime,.1)}}
+// ---- train
+const S=window.S={t:0,v:0,x:0,cmd:0,trac:0,dec:0,power:0,brake:0,curv:0,sq:0,sqEnd:-9,sqRoll:null,sqX:0,comp:0,auto:true,lim:C.limits_kmh[0],phase:'dwell',pt:0,doors:false,stop:C.stops_m[0],fired:[],hist:[],rel:true,joint:0,ax:[]};
+// real vehicle: power builds up in about 1 s. Game: full force at once
+const TRAIN={real:{vb:C.full_force_kmh/3.6,up:1.1,acc:C.accel*100,brk:C.brake*100},game:C.game&&{vb:C.game.full_force_kmh/3.6,up:20,acc:C.game.accel*100,brk:C.game.brake*100}},tr=()=>TRAIN[$('train').value],soundKmh=by=>S.v*3.6*($('train').value=='game'?$(by=='brake'?'bscale':'scale').value/100:1);
+const RES=v=>v>0?.012+.00012*v*v:0;
+const radius=v=>v?510-10*v:Infinity;  // curve slider: 0 = straight, then 500 m down to 40 m
+function newRun(){const m=$('run').value;S.slow=m=='slow'||m=='both'&&!S.slow;S.gentle=false}
+function go(p){S.phase=p;S.pt=0}
+async function openDoors(){if(S.doors)return;S.doors=true;fire(ROLE.doors_open)}
+async function closeDoors(){if(!S.doors)return;S.doors=false;return fire(ROLE.doors_close)}
+function autopilot(dt){S.pt+=dt;const bk=+$('brk').value/100,left=S.stop-S.x,lim=S.lim/3.6;
+ if(S.phase=='dwell'){S.cmd=-.3;if(S.pt>.7&&!S.doors&&!S.closing)openDoors();if(S.pt>8&&S.doors){S.closing=true;const p=S.pt;S.doorEnd=p+(ID[M.pick[ROLE.doors_close]]?.len||1)+.4;closeDoors()}if(S.closing&&S.pt>S.doorEnd){S.closing=false;S.x=0;S.stop=C.stops_m[S.n=((S.n||0)+1)%C.stops_m.length];newRun();go('run')}}
+ else if(S.phase=='run'){const a=+$('acc').value/100,gen=S.slow&&S.v>=C.slow.from_kmh/3.6,top=S.slow?Math.min(lim,C.slow.to_kmh/3.6):lim,d=top-S.v;S.gentle=gen&&d>.15;S.cmd=gen?clamp(((d>.15?+$('slow').value/100:d*.5)+RES(S.v))/(a*Math.min(1,tr().vb/S.v)),0,1):d>.6?1:clamp(.04+d*1.6,0,1);if(S.v*S.v/2/bk+S.v*.5>=left)go('brake')}
+ else{const need=S.v*S.v/2/Math.max(left,.3);S.cmd=-clamp(need/bk,.35,1.3);if(S.v<.05)go('dwell')}}
+function step(dt){S.t+=dt;if(S.auto)autopilot(dt);else S.cmd=$('ctl').value/100;
+ if(S.doors&&S.cmd>0)S.cmd=0;if(!S.auto&&S.v>=S.lim/3.6&&S.cmd>0)S.cmd=Math.min(S.cmd,.04);
+ const a=+$('acc').value/100,bk=+$('brk').value/100,want=Math.max(S.cmd,0),wb=Math.max(-S.cmd,0);
+ S.trac+=clamp(want-S.trac,-1.6*dt,tr().up*dt);S.bcmd=(S.bcmd||0)+clamp(wb-(S.bcmd||0),-1.6*dt,1.1*dt);
+ const f=S.trac*a*Math.min(1,tr().vb/Math.max(S.v,.01)),res=RES(S.v),v0=S.v;S.v=Math.max(0,S.v+(f-S.bcmd*bk-res)*dt);if(S.v<.02&&wb)S.v=0;S.x+=S.v*dt;
+ S.power=S.trac;/* power01: 1 = full power applied, 0 = none */const d=S.v>0?S.bcmd*bk:0;S.dec+=(d-S.dec)*Math.min(1,dt/.25);S.brake=S.dec;
+ if(S.v==0)S.rel=false;if(S.v>0&&v0==0&&!S.rel){S.rel=true;fire(ROLE.brake_release)}
+ const mid=Q.run_radius_m&&S.auto&&S.phase=='run'&&S.x>S.stop*.45&&S.x<S.stop*.65;S.curv+=((mid?1/Q.run_radius_m:1/radius(+$('curve').value))-S.curv)*Math.min(1,dt/.8);$('now').textContent=S.curv>1/800?`Curve, radius ${Math.round(1/S.curv/5)*5} m`:'';
+ const cv=Math.abs(S.curv);if(cv<1/250)S.sqRoll=null;else{if(S.sqRoll===null||S.sqX>100){S.sqRoll=Math.random();S.sqX=0}S.sqX+=S.v*dt;
+  if(S.sqRoll<curve(Q.chance,cv)*$('sqc').value/100&&S.v>5/3.6){S.sqRoll=2;S.sqEnd=S.t+.5+2*Math.random()**2.2;S.sqAmp=.7+.6*Math.random()}}
+ const sqOn=S.t<S.sqEnd&&S.v>2/3.6&&cv>1/250;S.sq+=((sqOn?S.sqAmp:0)-S.sq)*Math.min(1,dt/(sqOn?.06:.12));
+ const c=S.t%70;S.comp+=((M.comp=='on'||M.comp=='auto'&&c>5&&c<25?1:0)-S.comp)*Math.min(1,dt/.3);
+ // one joint at irregular distances; each passing axle clacks: C.clack.axles = [distance m, loudness], softer for the neighbouring cars
+ S.joint+=S.v*dt;S.next??=30;if(BY[ROLE.clack]&&S.joint>=S.next){for(const[d,g]of C.clack.axles)S.ax.push([S.next+d,g]);S.next+=$('joint').value*(.5+Math.random())}
+ if(S.ax.length){S.ax.sort((a,b)=>a[0]-b[0]);if(S.joint>=S.ax[0][0]){const g=S.ax.shift()[1];if(S.v>.5)fire(ROLE.clack,mapClamp(S.v,0,10,.25,1)*C.clack.gain*g,C.clack.pitch)}}}
+function mix(){const now=ac.currentTime,so=soloed();for(const t of T){const g=t.g,x=ID[t.id],k=soundKmh(g.by);let a=t.fn?t.fn(S):curve(t.gc||[[0,1]],k);if(t.mul)a*=curve(t.mul,g.by=='brake'?S.dec:S.power);if(x)a*=10**(x.rel/20);
+ t.pitch=t.pc?curve(t.pc,k):t.fix||!x||!x.ref?1:clamp(k/x.ref,.25,4);t.gain=a;let o=a*M.vol[g.id]*far(g.ref);if(M.mute[g.id]||so&&!M.solo[g.id])o=0;t.heard=o;t.out.gain.setTargetAtTime(o,now,.025);if(t.src)t.src.playbackRate.setTargetAtTime(t.pitch,now,.025)}}
+// ---- page
+function el(h){const d=document.createElement('template');d.innerHTML=h.trim();return d.content.firstChild}
+function picker(slot,cb){const p=el('<div class="pick"><button aria-label="Previous sample">‹</button><select aria-label="Sample"></select><button aria-label="Next sample">›</button></div>'),s=p.children[1];
+ for(const x of BY[slot])s.append(new Option((mark(x)=='keep'?'★ ':mark(x)=='reject'?'✕ ':'')+x.label+(x.vid?' · '+x.vid:''),x.id));s.value=M.pick[slot];
+ s.onchange=()=>{M.pick[slot]=s.value;keep();cb()};const mv=d=>()=>{s.selectedIndex=(s.selectedIndex+d+s.length)%s.length;s.onchange()};p.children[0].onclick=mv(-1);p.children[2].onclick=mv(1);p.sync=()=>s.value=M.pick[slot];return p}
+function ms(id){const d=el('<div class="ms"><button title="Mute">M</button><button title="Solo">S</button></div>');['mute','solo'].forEach((k,i)=>{const b=d.children[i],r=()=>{b.classList.toggle('on',!!M[k][id]);b.setAttribute('aria-pressed',!!M[k][id])};b.onclick=()=>{M[k][id]=!M[k][id];keep();r()};r()});return d}
+function vol(id,name){const v=el(`<input type="range" min="0" max="150" aria-label="${name} volume">`);v.value=M.vol[id]*100;v.title=v.value+' %';v.oninput=()=>{M.vol[id]=v.value/100;v.title=v.value+' %';keep()};return v}
+function page(){$('mix').textContent=$('evs').textContent=$('real').textContent='';
+ for(const g of GROUPS){const d=el('<div class="g"></div>'),h=el(`<div class="gh"><span>${g.name} <span class="dim" style="font-weight:400">${g.hint}</span></span><span></span></div>`),ts=T.filter(t=>t.g==g),pk=[];
+  let mid=el('<span></span>');if(ts.length>1&&g.mul&&BY[ts[0].slot].length>1){mid=el('<select aria-label="Version for all"><option value="">Version for all…</option></select>');for(const l of new Set(BY[ts[0].slot].map(x=>x.label)))mid.append(new Option(l));mid.onchange=()=>{ts.forEach((t,i)=>{const x=BY[t.slot].find(x=>x.label==(t.with?ID[M.pick[t.with]].label:mid.value));if(x){M.pick[t.slot]=x.id;pk[i].sync();setTrack(t)}});keep()}}
+  if(g.fn=='compressor'){mid=el('<select aria-label="Compressor"><option value="auto">Automatic</option><option value="on">On</option><option value="off">Off</option></select>');mid.value=M.comp;mid.onchange=()=>{M.comp=mid.value;keep()}}
+  h.append(mid,vol(g.id,g.name),ms(g.id));d.append(h);for(const t of ts){t.row=el(`<div class="t"><span>${t.name}</span><div class="bar"><i></i></div></div>`);t.bar=t.row.querySelector('i');const sib=T.find(o=>o.with==t.slot),p=t.with?el('<span class="dim">same recording</span>'):picker(t.slot,()=>{setTrack(t);if(sib){M.pick[sib.slot]=(BY[sib.slot].find(x=>x.label==ID[M.pick[t.slot]].label)||BY[sib.slot][0]).id;keep();setTrack(sib)}});p.sync??=()=>{};pk.push(p);t.row.append(p,el('<span class="dim"></span>'));t.info=t.row.lastChild;d.append(t.row)}$('mix').append(d)}
+ for(const [s,n] of EV){const r=el(`<div style="border-top:1px solid var(--line);padding:6px 0"><div class="row" style="justify-content:space-between"><button>${n}</button></div><div class="ev" style="grid-template-columns:minmax(0,1fr) 90px"></div></div>`);r.querySelector('button').onclick=()=>fire(s);r.firstChild.append(ms(s));r.lastChild.append(s==ROLE.clack?el('<span class="dim">Picked at random</span>'):picker(s,()=>fire(s)),vol(s,n));$('evs').append(r)}
+ for(const [s,n] of REAL){const r=el(`<div class="ev" style="grid-template-columns:122px minmax(0,1fr)"><button>${n}</button></div>`),b=r.firstChild;b.onclick=()=>playReal(s,b);r.append(picker(s,()=>{}));$('real').append(r)}}
+const cx=$('chart').getContext('2d');function draw(){const c=$('chart'),r=devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight;if(c.width!=(w*r|0)){c.width=w*r;c.height=h*r}cx.setTransform(r,0,0,r,0,0);cx.clearRect(0,0,w,h);const top=Math.ceil(S.lim*1.12/10)*10,L=26;cx.font='11px Segoe UI';cx.lineWidth=1;
+ for(let k=0;k<=top;k+=top>150?50:top>50?20:10){const y=h-6-(h-14)*k/top;cx.strokeStyle='#263035';cx.beginPath();cx.moveTo(L,y);cx.lineTo(w,y);cx.stroke();cx.fillStyle='#93a1a7';cx.fillText(k,2,y+4)}
+ const ln=(i,col,sc,fill)=>{cx.beginPath();let f=0;for(const p of S.hist){const x=w-(S.t-p[0])/60*(w-L);if(x<L)continue;const y=h-6-(h-14)*p[i]/sc;f?cx.lineTo(x,y):cx.moveTo(x,y);f=f||x}if(fill&&f){cx.lineTo(w,h-6);cx.lineTo(f,h-6);cx.fillStyle=col+'33';cx.fill()}cx.strokeStyle=col;cx.lineWidth=fill?1:2;cx.stroke()};
+ ln(2,'#6eca97',2,1);ln(3,'#e8a94a',2.5,1);ln(1,'#e6ecee',top)}
+const outs={ctl:v=>v>0?`Power ${v}`:v<0?`Brake ${-v}`:'Coast',curve:v=>v?radius(v)+' m':'Straight',cam:v=>v+' m',master:v=>v+' %',acc:v=>(v/100).toFixed(2)+' m/s²',brk:v=>(v/100).toFixed(2)+' m/s²',slow:v=>(v/100).toFixed(2)+' m/s²',scale:v=>(v/100).toFixed(2),bscale:v=>(v/100).toFixed(2),joint:v=>'~'+v+' m',sqc:v=>v+' %'};
+for(const[k,v]of Object.entries({acc:C.accel*100,brk:C.brake*100,slow:C.slow.accel*100,scale:(C.game?.speed_scale??1)*100,bscale:(C.game?.brake_scale??1)*100,sqc:Q.percent,joint:C.clack.spacing_m,master:C.volume_percent??70})){const e=$(k);if(+e.max<v)e.max=v;if(+e.min>v)e.min=v;e.value=v}if(!C.squeal)$('sqc').parentNode.style.display='none';if(!C.game)for(const k of['scale','bscale','train'])$(k).parentNode.style.display='none';if(!BY[ROLE.clack])$('joint').parentNode.style.display='none';
+for(const k in outs){const f=()=>{$(k+'o').textContent=outs[k](+$(k).value);if(k=='master'&&out)out.gain.setTargetAtTime(($(k).value/100)**2*2,ac.currentTime,.03)};$(k).addEventListener('input',f);f()}
+function setAuto(a){if(a&&!S.auto){S.closing=false;if(S.v>0){S.x=0;S.stop=C.stops_m[0];go('run')}else go('dwell')}if(!a&&S.closing)S.closing=false;S.auto=a;$('auto').classList.toggle('on',a);$('ctl').value=0;outsUp()}const outsUp=()=>$('ctlo').textContent=outs.ctl(+$('ctl').value);
+$('auto').onclick=()=>setAuto(!S.auto);$('ctl').addEventListener('input',()=>{if(S.auto){const v=$('ctl').value;setAuto(false);$('ctl').value=v;outsUp()}});
+$('run').onchange=()=>{if(S.auto&&S.phase=='run')newRun()};
+const setLim=v=>{S.lim=v;$('lim').textContent='Limit '+v};setLim(S.lim);$('lim').onclick=()=>{const a=C.limits_kmh;setLim(a[(a.indexOf(S.lim)+1)%a.length])};
+$('train').onchange=()=>{for(const k of['acc','brk']){const e=$(k),v=tr()[k];if(+e.max<v)e.max=v;if(+e.min>v)e.min=v;e.value=v;e.dispatchEvent(new Event('input'))}setLim($('train').value=='game'?C.game.top_kmh:C.limits_kmh[0])};
+addEventListener('keydown',e=>{if(!ac||e.ctrlKey||e.metaKey||e.altKey||e.target.tagName=='SELECT')return;const k=e.key.toLowerCase(),n=d=>{const v=clamp(+$('ctl').value+d,-100,100);if(S.auto)setAuto(false);$('ctl').value=v;outsUp()};
+ if(k=='arrowup')n(25);else if(k=='arrowdown')n(-25);else if(k==' '){if(S.auto)setAuto(false);$('ctl').value=0;outsUp()}else if(k=='h')fire(ROLE.horn);else if(k=='a')setAuto(!S.auto);else if(k=='d'){if(S.v==0)S.doors?closeDoors():openDoors()}else return;e.preventDefault()});
+const exp=()=>({made:new Date().toISOString().slice(0,10),compressor:M.comp,...(C.game?{speed_scale:$('scale').value/100,brake_scale:$('bscale').value/100}:{}),rail_joint_spacing_m:+$('joint').value,tracks:T.map(t=>({track:t.g.id,slot:t.slot,file:ID[M.pick[t.slot]].file,file_gain_db:ID[M.pick[t.slot]].gain_db,rel_db:ID[M.pick[t.slot]].rel,ref_kmh:ID[M.pick[t.slot]].ref,volume:M.vol[t.g.id],muted:!!M.mute[t.g.id],gain_by_kmh:t.gc,times:t.mul?{by:t.g.by,curve:t.mul}:null,pitch_by_kmh:t.pc||null,fixed_pitch:!!t.fix,function:(t.g.fn=='brake')?`game brake, maxGain ${t.g.max_gain??1}`:t.g.fn=='squeal'?{chance_per_100m_by_curvature:Q.chance.map(([k,c])=>[k,c*$('sqc').value/100]),seconds:[.5,2.5],gain:Q.gain}:t.g.fn||null})),events:EV.map(([s])=>({event:s,file:s==ROLE.clack?BY[s].map(x=>x.file):ID[M.pick[s]].file,volume:M.vol[s],muted:!!M.mute[s]}))});
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(exp(),null,1)],{type:'application/json'}));a.download=C.key+'_mix.json';a.click();$('msg').textContent='Saved '+a.download};
+$('reset').onclick=()=>{M=fresh();keep();page();T.forEach(setTrack);$('msg').textContent='Mix reset'};
+let last=0,frame=0;function tick(){const n=performance.now()/1e3;let d=Math.min(n-last,1);last=n;while(d>0){step(Math.min(d,1/60));d-=1/60}mix();if(!(frame++%3)){S.hist.push([S.t,S.v*3.6,S.power,S.dec]);while(S.hist[0][0]<S.t-61)S.hist.shift()}}
+function show(){if(!document.hidden){$('v').textContent=Math.round(S.v*3.6);$('state').textContent=S.v==0?(S.closing?'Doors closing':S.doors?'Doors open':'Stopped'):S.bcmd>.02?'Braking':S.auto&&S.phase=='run'&&S.gentle?'Slow climb':S.trac>.05?'Accelerating':S.power>.002?'Holding speed':'Coasting';$('next').textContent=S.auto&&S.v>0?`Station in ${Math.max(0,Math.round(S.stop-S.x))} m`:'';
+ for(const t of T){t.bar.style.width=Math.min(100,t.heard*100)+'%';t.row.classList.toggle('off',t.heard<.01);t.info.textContent=t.heard<.01?'':t.fix||!ID[t.id]?.ref?'':`pitch ×${t.pitch.toFixed(2)}`}draw();
+ const a=new Float32Array(2048);meter.getFloatTimeDomainData(a);let p=0;for(const x of a)p=Math.max(p,Math.abs(x));S.peak=Math.max(S.peak||0,p);if(p>1){$('msg').textContent='Too loud: clipping';S.clip=S.t}else if(S.clip&&S.t-S.clip>2){$('msg').textContent='';S.clip=0}}requestAnimationFrame(show)}
+$('start').onclick=async()=>{if(ac)return;ac=window.ac=new AudioContext({sampleRate:48000});ac.resume();out=ac.createGain();out.gain.value=($('master').value/100)**2*2;bus=ac.createGain();realBus=ac.createGain();realBus.gain.value=.5;meter=window.meter=ac.createAnalyser();meter.fftSize=16384;bus.connect(out);realBus.connect(out);out.connect(meter);meter.connect(ac.destination);
+ T.forEach(t=>{t.out=ac.createGain();t.out.gain.value=0;t.out.connect(bus)});const ids=[...T.map(t=>M.pick[t.slot]),...EV.filter(e=>e[0]!=ROLE.clack).map(e=>M.pick[e[0]]),...(BY[ROLE.clack]||[]).map(x=>x.id)];let n=0;await Promise.allSettled(ids.map(i=>get(i).then(()=>$('load').textContent=`Loading ${++n} of ${ids.length}`)));
+ await Promise.all(T.map(setTrack));$('go').remove();last=performance.now()/1e3;setInterval(tick,25);show()};
+page();
+</script></body></html>

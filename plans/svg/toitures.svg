@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430.0mm" height="336.0mm" viewBox="0 0 2150 1680"><rect width="100%" height="100%" fill="#fff"/><text x="40.0" y="48.0" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#111" text-anchor="start" font-weight="bold">Toitures</text>
+<text x="40.0" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#444" text-anchor="start">Longueurs estimées sur vues latérales ; largeurs supposées ; aucune vue orthogonale disponible (N04).</text>
+<rect x="155.5" y="160.0" width="1633.5" height="280.0" rx="0" fill="#E4E6E8" stroke="#111" stroke-width="1.6"/>
+<path d="M1789.0 160.0 L1865.0 160.0 L1879.4 177.5 L1887.5 195.0 L1894.4 212.5 L1900.0 230.0 L1904.4 247.5 L1907.5 265.0 L1909.4 282.5 L1910.0 300.0 L1910.0 300.0 L1909.4 317.5 L1907.5 335.0 L1904.4 352.5 L1900.0 370.0 L1894.4 387.5 L1887.5 405.0 L1879.4 422.5 L1865.0 440.0 L1789.0 440.0 Z" fill="#E4E6E8" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5" stroke-linejoin="round"/>
+<rect x="1900.0" y="279.0" width="60.0" height="42.0" rx="0" fill="#33363a" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="910.0" y="205.0" width="410.0" height="190.0" rx="5" fill="#a3a8ad" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="918.0" y="235.0" width="52.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="986.3" y="235.0" width="52.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1054.7" y="235.0" width="52.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1123.0" y="235.0" width="52.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1191.3" y="235.0" width="52.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1259.7" y="235.0" width="52.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1496.0" y="225.0" width="113.0" height="150.0" rx="0" fill="#4a4d52" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="1640.0" y="270.0" width="50.0" height="60.0" rx="0" fill="#4a4d52" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="330.0" y="250.0" width="80.0" height="100.0" rx="0" fill="#777" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<line x1="175.0" y1="300.0" x2="430.0" y2="300.0" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="420.0" y="220.0" width="20.0" height="160.0" rx="0" fill="#444" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<text x="40.0" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111" text-anchor="start" font-weight="bold">MR3V / MR6V, extrémité</text>
+<line x1="910.0" y1="465.0" x2="1320.0" y2="465.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="910.0" y1="458.0" x2="910.0" y2="472.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1320.0" y1="458.0" x2="1320.0" y2="472.0" stroke="#1d5fc4" stroke-width="1"/>
+<text x="1115.0" y="459.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d5fc4" text-anchor="middle">CVC 4,10 m</text>
+<line x1="1496.0" y1="465.0" x2="1609.0" y2="465.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1496.0" y1="458.0" x2="1496.0" y2="472.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1609.0" y1="458.0" x2="1609.0" y2="472.0" stroke="#1d5fc4" stroke-width="1"/>
+<text x="1552.5" y="459.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d5fc4" text-anchor="middle">1,13</text>
+<line x1="1640.0" y1="490.0" x2="1690.0" y2="490.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1640.0" y1="483.0" x2="1640.0" y2="497.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1690.0" y1="483.0" x2="1690.0" y2="497.0" stroke="#1d5fc4" stroke-width="1"/>
+<text x="1665.0" y="484.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d5fc4" text-anchor="middle">0,50</text>
+<rect x="155.5" y="515.0" width="1709.0" height="280.0" rx="0" fill="#E4E6E8" stroke="#111" stroke-width="1.6"/>
+<rect x="910.0" y="560.0" width="410.0" height="190.0" rx="5" fill="#a3a8ad" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="918.0" y="590.0" width="52.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="986.3" y="590.0" width="52.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1054.7" y="590.0" width="52.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1123.0" y="590.0" width="52.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1191.3" y="590.0" width="52.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1259.7" y="590.0" width="52.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1610.0" y="605.0" width="80.0" height="100.0" rx="0" fill="#777" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<line x1="1845.0" y1="655.0" x2="1590.0" y2="655.0" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="1580.0" y="575.0" width="20.0" height="160.0" rx="0" fill="#444" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<text x="40.0" y="505.0" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111" text-anchor="start" font-weight="bold">MR3V / MR6V, intermédiaire (motrice MR6V)</text>
+<line x1="910.0" y1="820.0" x2="1320.0" y2="820.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="910.0" y1="813.0" x2="910.0" y2="827.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1320.0" y1="813.0" x2="1320.0" y2="827.0" stroke="#1d5fc4" stroke-width="1"/>
+<text x="1115.0" y="814.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d5fc4" text-anchor="middle">CVC 4,10 m</text>
+<rect x="299.0" y="885.0" width="1413.0" height="250.0" rx="0" fill="#E4E6E8" stroke="#111" stroke-width="1.6"/>
+<path d="M1712.0 885.0 L1743.0 885.0 L1764.4 900.6 L1778.6 916.2 L1790.7 931.9 L1800.5 947.5 L1808.2 963.1 L1813.6 978.8 L1816.9 994.4 L1818.0 1010.0 L1818.0 1010.0 L1816.9 1025.6 L1813.6 1041.2 L1808.2 1056.9 L1800.5 1072.5 L1790.7 1088.1 L1778.6 1103.8 L1764.4 1119.4 L1743.0 1135.0 L1712.0 1135.0 Z" fill="#E4E6E8" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5" stroke-linejoin="round"/>
+<rect x="1808.0" y="989.0" width="68.0" height="42.0" rx="0" fill="#33363a" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="900.0" y="915.0" width="380.0" height="190.0" rx="5" fill="#a3a8ad" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="908.0" y="945.0" width="47.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="971.3" y="945.0" width="47.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1034.7" y="945.0" width="47.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1098.0" y="945.0" width="47.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1161.3" y="945.0" width="47.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1224.7" y="945.0" width="47.3" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="330.0" y="930.0" width="480.0" height="160.0" rx="0" fill="#4a4d52" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="1500.0" y="980.0" width="110.0" height="60.0" rx="0" fill="#4a4d52" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<text x="40.0" y="860.0" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111" text-anchor="start" font-weight="bold">MRV, extrémité</text>
+<line x1="900.0" y1="1175.0" x2="1280.0" y2="1175.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="900.0" y1="1168.0" x2="900.0" y2="1182.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1280.0" y1="1168.0" x2="1280.0" y2="1182.0" stroke="#1d5fc4" stroke-width="1"/>
+<text x="1090.0" y="1169.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d5fc4" text-anchor="middle">CVC 3,80 m</text>
+<line x1="330.0" y1="1175.0" x2="810.0" y2="1175.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="330.0" y1="1168.0" x2="330.0" y2="1182.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="810.0" y1="1168.0" x2="810.0" y2="1182.0" stroke="#1d5fc4" stroke-width="1"/>
+<text x="570.0" y="1169.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d5fc4" text-anchor="middle">4,80</text>
+<line x1="1500.0" y1="1175.0" x2="1610.0" y2="1175.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1500.0" y1="1168.0" x2="1500.0" y2="1182.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1610.0" y1="1168.0" x2="1610.0" y2="1182.0" stroke="#1d5fc4" stroke-width="1"/>
+<text x="1555.0" y="1169.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d5fc4" text-anchor="middle">1,10</text>
+<rect x="312.0" y="1240.0" width="1396.0" height="250.0" rx="0" fill="#E4E6E8" stroke="#111" stroke-width="1.6"/>
+<rect x="725.0" y="1270.0" width="365.0" height="190.0" rx="5" fill="#a3a8ad" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="733.0" y="1300.0" width="44.8" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="793.8" y="1300.0" width="44.8" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="854.7" y="1300.0" width="44.8" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="915.5" y="1300.0" width="44.8" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="976.3" y="1300.0" width="44.8" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1037.2" y="1300.0" width="44.8" height="130.0" rx="3" fill="#7d838a" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<rect x="1120.0" y="1285.0" width="230.0" height="160.0" rx="0" fill="#4a4d52" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="355.0" y="1340.0" width="35.0" height="50.0" rx="0" fill="#4a4d52" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<rect x="1630.0" y="1340.0" width="35.0" height="50.0" rx="0" fill="#4a4d52" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<text x="40.0" y="1215.0" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111" text-anchor="start" font-weight="bold">MRV, intermédiaire</text>
+<line x1="725.0" y1="1530.0" x2="1090.0" y2="1530.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="725.0" y1="1523.0" x2="725.0" y2="1537.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1090.0" y1="1523.0" x2="1090.0" y2="1537.0" stroke="#1d5fc4" stroke-width="1"/>
+<text x="907.5" y="1524.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d5fc4" text-anchor="middle">CVC 3,65 m</text>
+<line x1="1120.0" y1="1530.0" x2="1350.0" y2="1530.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1120.0" y1="1523.0" x2="1120.0" y2="1537.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1350.0" y1="1523.0" x2="1350.0" y2="1537.0" stroke="#1d5fc4" stroke-width="1"/>
+<text x="1235.0" y="1524.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d5fc4" text-anchor="middle">2,30</text>
+<line x1="355.0" y1="1555.0" x2="390.0" y2="1555.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="355.0" y1="1548.0" x2="355.0" y2="1562.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="390.0" y1="1548.0" x2="390.0" y2="1562.0" stroke="#1d5fc4" stroke-width="1"/>
+<text x="372.5" y="1549.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d5fc4" text-anchor="middle">0,35</text>
+<line x1="1630.0" y1="1555.0" x2="1665.0" y2="1555.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1630.0" y1="1548.0" x2="1630.0" y2="1562.0" stroke="#1d5fc4" stroke-width="1"/>
+<line x1="1665.0" y1="1548.0" x2="1665.0" y2="1562.0" stroke="#1d5fc4" stroke-width="1"/>
+<text x="1647.5" y="1549.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d5fc4" text-anchor="middle">0,35</text>
+<line x1="40.0" y1="1649.0" x2="100.0" y2="1649.0" stroke="#111" stroke-width="1.6"/>
+<text x="110.0" y="1654.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111" text-anchor="start">confirmé, recoupé ou mesuré</text>
+<line x1="346.0" y1="1649.0" x2="406.0" y2="1649.0" stroke="#1d5fc4" stroke-width="1.6" stroke-dasharray="9 5"/>
+<text x="416.0" y="1654.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111" text-anchor="start">estimé</text>
+<line x1="484.0" y1="1649.0" x2="544.0" y2="1649.0" stroke="#c4301d" stroke-width="1.6" stroke-dasharray="2 5"/>
+<text x="554.0" y="1654.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111" text-anchor="start">hypothétique</text>
+<line x1="690.0" y1="1649.0" x2="890.0" y2="1649.0" stroke="#111" stroke-width="4"/>
+<text x="900.0" y="1654.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111" text-anchor="start">2 m</text>
+<text x="2110.0" y="1654.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#666" text-anchor="end">Dossier GPE – TF3, 26/12/2026. Reconstruction, pas un plan constructeur. Échelle 1:50</text></svg>

@@ -1,0 +1,51 @@
+{
+ "rame": "MRV",
+ "longueur_nez": [
+  -23.054,
+  23.054
+ ],
+ "largeur_caisse": [
+  -1.25,
+  1.25
+ ],
+ "hauteur_sans_panto": [
+  0.62,
+  3.93
+ ],
+ "roue_bas": [
+  -0.03,
+  0.87
+ ],
+ "triangles": {
+  "MRV_extremite": {
+   "lod0": 12644,
+   "lod1": 336,
+   "lod2": 66
+  },
+  "MRV_intermediaire": {
+   "lod0": 5794,
+   "lod1": 330,
+   "lod2": 48
+  }
+ },
+ "objets": 125,
+ "collections": {
+  "References": 4,
+  "Body": 3,
+  "Front": 6,
+  "Roof": 3,
+  "Underframe": 3,
+  "Bogies": 6,
+  "Wheels": 36,
+  "Doors": 36,
+  "Windows": 5,
+  "Interior": 6,
+  "Intercirculation": 2,
+  "Couplers": 2,
+  "Lights": 4,
+  "Equipment": 0,
+  "Animations": 36,
+  "Collision": 3,
+  "LODs": 6
+ }
+}

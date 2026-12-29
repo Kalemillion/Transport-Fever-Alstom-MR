@@ -1,0 +1,16 @@
+{
+    "name": "Grand Paris Express: MR3V, MR6V, MRV",
+    "summary": "Configuration préliminaire, sans maillages.",
+    "description": "Configuration préliminaire issue du dossier de référence. Sans maillages ni textures : ne pas publier.",
+    "authors": [
+        {
+            "name": "À COMPLÉTER",
+            "role": "CREATOR"
+        }
+    ],
+    "tags": [
+        "Vehicle",
+        "Train"
+    ],
+    "url": ""
+}

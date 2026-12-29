@@ -1,0 +1,11 @@
+﻿Rame;Parametre;Valeur;Source_ID;Motif
+MRV;Longueur;46 m;S007;Étude antérieure à la rame livrée
+MRV;Longueur;45 m;S006;Arrondi 3 × 15 m
+MRV;Entraxe des portes;4,95 m;S007;Non conforme à la rame 4004 mesurée
+MRV;Entraxe des portes;4,716 m;M03;Premier calcul, sans correction de profondeur du nez
+MRV;Nez au-delà du joint de cabine;1,50 m;M03;"Forme elliptique supposée ; 1,06 m mesuré sur trois photos (M08)"
+MRV;Empattement;2,41 m;M03;"Roues mal ramenées à leur plan ; 2,28 m sur deux photos"
+MRV;Capacité;498;S032;Densité non précisée
+MR6V;Capacité;960;S018;"Presse ; 1 000 officiel"
+"MR3V;MR6V";Forme de face avant;Rendus 2018-2019;S022;Les rames photographiées priment
+"MR3V;MR6V";Pantographes;2 par motrice;S005;"Un seul observé ; à vérifier"

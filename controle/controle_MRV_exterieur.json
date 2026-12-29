@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-27",
+ "rame": "MRV",
+ "cotes": [
+  {
+   "cote": "Longueur de nez à nez",
+   "valeur": 46.12,
+   "min": 46.019999999999996,
+   "max": 46.22,
+   "source": "M08",
+   "ok": true
+  },
+  {
+   "cote": "Largeur hors tout",
+   "valeur": 2.58,
+   "min": 2.45,
+   "max": 2.65,
+   "source": "S008 : 2,50 m, seuils et absorbeurs en plus",
+   "ok": true
+  },
+  {
+   "cote": "Hauteur, pantographes repliés",
+   "valeur": 3.955,
+   "min": 3.9,
+   "max": 4.0,
+   "source": "S001 : 4,00 m au plus",
+   "ok": true
+  },
+  {
+   "cote": "Bas des roues",
+   "valeur": -0.028,
+   "min": -0.04,
+   "max": 0.005,
+   "source": "plan du rail",
+   "ok": true
+  },
+  {
+   "cote": "Longueur sur absorbeurs",
+   "valeur": 46.584,
+   "min": 46.3,
+   "max": 46.8,
+   "source": "P016, P018",
+   "ok": true
+  },
+  {
+   "cote": "Longueur sur attelages",
+   "valeur": 47.304,
+   "min": 46.9,
+   "max": 47.5,
+   "source": "M08 ; S008 annonce 47 m",
+   "ok": true
+  },
+  {
+   "cote": "Vide entre voitures 1 et 2",
+   "valeur": 0.89,
+   "min": 0.8,
+   "max": 1.05,
+   "source": "geometrie.py",
+   "ok": true
+  },
+  {
+   "cote": "Vide entre voitures 2 et 3",
+   "valeur": 0.89,
+   "min": 0.8,
+   "max": 1.05,
+   "source": "geometrie.py",
+   "ok": true
+  }
+ ],
+ "faces_degenerees": 0,
+ "echelles_negatives": 0,
+ "triangles_par_voiture": {
+  "M40xx-1": 63875,
+  "R40xx-2": 47443,
+  "M40xx-3": 63875
+ },
+ "triangles_rame": 178833,
+ "faces_a_l_envers": {
+  "rayons": 418898,
+  "touches": 1816,
+  "part_pour_mille": 4.34,
+  "detail": {
+   "int_coque / creme": 732,
+   "caisse / noir": 282,
+   "raccord / anthra": 276,
+   "raccord / caoutchouc": 214,
+   "caisse / joint": 72,
+   "dessous / coffre": 28,
+   "porte1_d_ar / joint": 20,
+   "porte1_g_ar / joint": 20,
+   "carenages / chassis": 18,
+   "caisse / gris_clair": 14,
+   "porte1_g_av / joint": 14,
+   "porte3_d_av / joint": 12
+  }
+ }
+}

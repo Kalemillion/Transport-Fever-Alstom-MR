@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-27",
+ "rame": "MR3V",
+ "cotes": [
+  {
+   "cote": "Longueur de nez à nez",
+   "valeur": 53.97,
+   "min": 53.9,
+   "max": 54.1,
+   "source": "S001",
+   "ok": true
+  },
+  {
+   "cote": "Largeur hors tout",
+   "valeur": 2.808,
+   "min": 2.75,
+   "max": 2.85,
+   "source": "S001",
+   "ok": true
+  },
+  {
+   "cote": "Hauteur, pantographes repliés",
+   "valeur": 3.988,
+   "min": 3.9,
+   "max": 4.0,
+   "source": "S001 : 4,00 m au plus",
+   "ok": true
+  },
+  {
+   "cote": "Bas des roues",
+   "valeur": -0.028,
+   "min": -0.04,
+   "max": 0.005,
+   "source": "plan du rail",
+   "ok": true
+  },
+  {
+   "cote": "Vide entre voitures 1 et 2",
+   "valeur": 0.91,
+   "min": 0.87,
+   "max": 0.95,
+   "source": "M01",
+   "ok": true
+  },
+  {
+   "cote": "Vide entre voitures 2 et 3",
+   "valeur": 0.91,
+   "min": 0.87,
+   "max": 0.95,
+   "source": "M01",
+   "ok": true
+  },
+  {
+   "cote": "Pantographe de la voiture 1, écart au centre",
+   "valeur": -6.91,
+   "min": -8.6,
+   "max": -5.5,
+   "source": "transposé de la MR6V",
+   "ok": true
+  },
+  {
+   "cote": "Pantographe de la voiture 3, écart au centre",
+   "valeur": 6.91,
+   "min": 5.5,
+   "max": 8.6,
+   "source": "transposé de la MR6V",
+   "ok": true
+  }
+ ],
+ "faces_degenerees": 0,
+ "echelles_negatives": 0,
+ "triangles_par_voiture": {
+  "M30xx-1": 63224,
+  "R30xx-2": 45921,
+  "M30xx-3": 63224
+ },
+ "triangles_rame": 174785,
+ "faces_a_l_envers": {
+  "rayons": 420155,
+  "touches": 351,
+  "part_pour_mille": 0.84,
+  "detail": {
+   "caisse / noir": 117,
+   "caisse / joint": 94,
+   "caisse / blanc": 20,
+   "caisse / acier": 16,
+   "porte1_g_av / joint": 16,
+   "porte1_d_av / joint": 14,
+   "porte3_d_ar / joint": 12,
+   "porte3_g_ar / joint": 10,
+   "raccord / joint": 10,
+   "porte1_g_ar / paroi": 6,
+   "porte1_d_ar / paroi": 6,
+   "porte1_d_ar / joint": 5
+  }
+ }
+}

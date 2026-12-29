@@ -1,0 +1,518 @@
+{
+ "name": "MRV, ligne 18",
+ "key": "mrv",
+ "top_kmh": 100,
+ "limits_kmh": [
+  100,
+  60,
+  40
+ ],
+ "stops_m": [
+  2225,
+  2400,
+  900
+ ],
+ "accel": 0.99,
+ "brake": 0.8,
+ "full_force_kmh": 37,
+ "game": {
+  "mass_t": 78,
+  "force_kn": 128,
+  "power_kw": 1300,
+  "brake": 2.5,
+  "top_kmh": 100
+ },
+ "slow": {
+  "from_kmh": 40,
+  "to_kmh": 60,
+  "accel": 0.2
+ },
+ "clack": {
+  "spacing_m": 100,
+  "axles": [
+   [
+    0,
+    1
+   ],
+   [
+    2.28,
+    1
+   ],
+   [
+    10,
+    0.5
+   ],
+   [
+    12.28,
+    0.5
+   ]
+  ],
+  "gain": 0.6,
+  "pitch": 1
+ },
+ "roles": {
+  "doors_close": "doors_close",
+  "doors_open": "doors_open"
+ },
+ "groups": [
+  {
+   "id": "motor",
+   "name": "Traction",
+   "hint": "puissance",
+   "by": "power",
+   "mul": [
+    [
+     0,
+     0
+    ],
+    [
+     0.03,
+     0.5
+    ],
+    [
+     0.3,
+     0.8
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "tracks": [
+    {
+     "slot": "motor_0",
+     "name": "0 à 27 km/h, 860 Hz fixe",
+     "gain": [
+      [
+       0,
+       0.6
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       26.7,
+       1
+      ],
+      [
+       27.2,
+       0
+      ]
+     ],
+     "fixed": true
+    },
+    {
+     "slot": "motor_1",
+     "name": "27 à 42 km/h, 1 190 Hz fixe",
+     "gain": [
+      [
+       26.7,
+       0
+      ],
+      [
+       27.2,
+       1
+      ],
+      [
+       41.8,
+       1
+      ],
+      [
+       42.3,
+       0
+      ]
+     ],
+     "fixed": true
+    },
+    {
+     "slot": "motor_2",
+     "name": "42 à 58 km/h",
+     "gain": [
+      [
+       41.8,
+       0
+      ],
+      [
+       42.3,
+       1
+      ],
+      [
+       54,
+       1
+      ],
+      [
+       58,
+       0.7
+      ],
+      [
+       62,
+       0
+      ]
+     ]
+    },
+    {
+     "slot": "motor_3",
+     "name": "58 à 76 km/h",
+     "gain": [
+      [
+       54,
+       0
+      ],
+      [
+       58,
+       0.7
+      ],
+      [
+       62,
+       1
+      ],
+      [
+       72,
+       1
+      ],
+      [
+       76,
+       0.7
+      ],
+      [
+       80,
+       0
+      ]
+     ]
+    },
+    {
+     "slot": "motor_4",
+     "name": "plus de 76 km/h",
+     "gain": [
+      [
+       72,
+       0
+      ],
+      [
+       76,
+       0.7
+      ],
+      [
+       80,
+       1
+      ],
+      [
+       100,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ebrake",
+   "name": "Freinage électrique",
+   "hint": "effort de freinage",
+   "by": "brake",
+   "mul": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.3,
+     0.7
+    ],
+    [
+     0.8,
+     1
+    ]
+   ],
+   "tracks": [
+    {
+     "slot": "ebrake_4",
+     "name": "plus de 68 km/h",
+     "gain": [
+      [
+       64,
+       0
+      ],
+      [
+       68,
+       0.7
+      ],
+      [
+       72,
+       1
+      ],
+      [
+       100,
+       1
+      ]
+     ]
+    },
+    {
+     "slot": "ebrake_3",
+     "name": "42 à 68 km/h",
+     "gain": [
+      [
+       41.8,
+       0
+      ],
+      [
+       42.3,
+       1
+      ],
+      [
+       64,
+       1
+      ],
+      [
+       68,
+       0.7
+      ],
+      [
+       72,
+       0
+      ]
+     ]
+    },
+    {
+     "slot": "ebrake_1",
+     "name": "27 à 42 km/h, 1 190 Hz fixe",
+     "gain": [
+      [
+       26.7,
+       0
+      ],
+      [
+       27.2,
+       1
+      ],
+      [
+       41.8,
+       1
+      ],
+      [
+       42.3,
+       0
+      ]
+     ],
+     "fixed": true
+    },
+    {
+     "slot": "ebrake_0",
+     "name": "moins de 27 km/h, 860 Hz fixe",
+     "gain": [
+      [
+       2,
+       0
+      ],
+      [
+       5,
+       0.8
+      ],
+      [
+       26.7,
+       1
+      ],
+      [
+       27.2,
+       0
+      ]
+     ],
+     "fixed": true
+    }
+   ]
+  },
+  {
+   "id": "friction",
+   "name": "Fin de freinage",
+   "hint": "juste avant l’arrêt",
+   "fn": "brake",
+   "max_gain": 0.8,
+   "tracks": [
+    {
+     "slot": "friction",
+     "name": "Grincement bref"
+    }
+   ]
+  },
+  {
+   "id": "rolling",
+   "name": "Roulement",
+   "hint": "vitesse",
+   "ref": 20,
+   "tracks": [
+    {
+     "slot": "run_40",
+     "name": "jusqu’à 52 km/h",
+     "gain": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0.1
+      ],
+      [
+       20,
+       0.35
+      ],
+      [
+       42,
+       0.7
+      ],
+      [
+       48,
+       0.6
+      ],
+      [
+       56,
+       0
+      ]
+     ]
+    },
+    {
+     "slot": "run_60",
+     "name": "52 à 80 km/h",
+     "gain": [
+      [
+       48,
+       0
+      ],
+      [
+       56,
+       0.75
+      ],
+      [
+       63,
+       0.8
+      ],
+      [
+       74,
+       0.7
+      ],
+      [
+       84,
+       0
+      ]
+     ]
+    },
+    {
+     "slot": "run_95",
+     "name": "plus de 80 km/h",
+     "gain": [
+      [
+       74,
+       0
+      ],
+      [
+       84,
+       0.8
+      ],
+      [
+       100,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "idle",
+   "name": "Auxiliaires",
+   "hint": "toujours",
+   "ref": 10,
+   "tracks": [
+    {
+     "slot": "standstill",
+     "name": "Ventilation et convertisseur",
+     "gain": [
+      [
+       0,
+       0.5
+      ],
+      [
+       10,
+       0.4
+      ],
+      [
+       40,
+       0.2
+      ],
+      [
+       100,
+       0.15
+      ]
+     ],
+     "fixed": true
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "slot": "doors_open",
+   "name": "Ouverture des portes et signal",
+   "volume": 0.7,
+   "ref": 15
+  },
+  {
+   "slot": "doors_close",
+   "name": "Signal et fermeture des portes",
+   "volume": 0.7,
+   "ref": 15
+  },
+  {
+   "slot": "clack",
+   "name": "Joints du viaduc",
+   "volume": 0.5,
+   "ref": 15
+  }
+ ],
+ "compare": [
+  {
+   "slot": "depart",
+   "name": "Vrai départ, Christ de Saclay"
+  },
+  {
+   "slot": "arret",
+   "name": "Vrai freinage"
+  },
+  {
+   "slot": "trajet",
+   "name": "Vrai trajet Polytechnique – Paris-Saclay"
+  }
+ ],
+ "sounds": [
+  {
+   "catalog": "boucles/loops.json"
+  },
+  {
+   "slot": "doors_open",
+   "files": "decoupes/doors_open/*.wav"
+  },
+  {
+   "slot": "doors_close",
+   "files": "decoupes/doors_close/*.wav"
+  },
+  {
+   "slot": "clack",
+   "files": "decoupes/clack/*.wav"
+  },
+  {
+   "slot": "depart",
+   "files": "reel/depart/*.wav"
+  },
+  {
+   "slot": "arret",
+   "files": "reel/arret/*.wav"
+  },
+  {
+   "slot": "trajet",
+   "files": "reel/trajet/*.wav"
+  }
+ ]
+}

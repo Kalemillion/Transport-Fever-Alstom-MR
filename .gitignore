@@ -1,0 +1,33 @@
+# Python et Blender
+__pycache__/
+*.pyc
+*.blend1
+_temp/
+
+# Construit par outils/mod/reconstruire_mod.py et exporte_tf2.py
+jeu/
+
+# Paquets des révisions passées : sur le disque seulement
+archives/versions/
+
+# Notes de travail d'une session à l'autre
+docs/suivi/passation.md
+
+# Jamais de vidéo
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+*.m4v
+*.wmv
+*.flv
+*.ogv
+*.gif
+
+# Scènes d'éclairage : refaites par outils/mod/lumiere/lumiere.sh ; seuls restent les planches et les bilans
+maquettes/lumiere/*/*.blend
+maquettes/lumiere/*/*.npz
+maquettes/lumiere/*/surfaces.json
+maquettes/lumiere/*/*_ecran.png
+maquettes/lumiere/*/*_oeil_habitue.png

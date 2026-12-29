@@ -1,0 +1,7 @@
+import numpy as np
+from surf_mrv import rayon
+w=lambda u,v:(1080+u/2.9,1480+v/2.9); r=lambda u,v:(420+u/3.4,1380+v/3.4)
+def P(n,uv,y): o,d=rayon('P016',[uv]); t=(-y-o[1])/d[0,1]; X=o+d[0]*t; print(f'{n:22s} y=-{y:.2f} x={X[0]:.2f} z={X[2]:.2f}')
+for a in (('roue av jante',w(1410,715),.85),('roue av haut',w(1385,310),.85),('roue av bas',w(1440,1125),.85),('roue av cap',w(1340,705),.93),('roue ar',w(330,440),.85),('roue ar haut',w(310,120),.85),('roue ar bas',w(350,770),.85),('capteur roue ar',w(205,450),1.0),
+ ('boite claire hg',w(395,390),1.15),('boite claire bd',w(478,740),1.15),('boite gr hg',w(497,480),1.17),('boite gr hd',w(638,510),1.17),('boite gr bd',w(638,895),1.17),('patin g',w(450,812),1.25),('patin d',w(605,848),1.25),('moteur/cyl face',w(765,650),.95),('sabot haut',w(1160,500),.80),('sabot bas',w(1150,790),.80),('amort. haut',w(765,250),.95),('amort. bas',w(765,470),.95),('longeron g',w(365,65),1.1),('longeron d',w(945,240),1.1),('platine trou',w(1637,345),1.1),('platine g',w(1550,275),1.1),('platine d',w(1725,480),1.1),('chasse-pierre',w(1745,1075),.75),('reservoir',w(120,235),.9),
+ ('bogie1 roue av',r(590,375),.85),('coffre g h',r(840,215),1.1),('coffre g b',r(833,500),1.1),('coffre joint',r(1030,250),1.1),('coffre d h',r(1310,300),1.1),('coffre d b',r(1370,655),1.1),('capt. bogie1',r(230,300),1.17),('grille',r(1540,400),1.05),('cylindre',r(1770,590),.9),*[(f'patte {i}',r(*q),1.17) for i,q in enumerate([(545,60),(615,70),(715,85),(855,105),(935,120),(1180,165),(1265,180),(1350,190),(1550,220),(1630,240),(1790,265)])]): P(*a)

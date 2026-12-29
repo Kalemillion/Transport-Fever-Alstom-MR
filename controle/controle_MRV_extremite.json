@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-27",
+ "points_ecartes_avant_ajustement": {
+  "P015/ext": 47,
+  "P016/ext": 14,
+  "P018/ext": 9,
+  "P015/led_e": 10,
+  "P016/led_e": 2,
+  "P018/led_e": 2,
+  "P015/led_i": 9,
+  "P016/led_i": 2,
+  "P018/led_i": 2
+ },
+ "tolerance": {
+  "moyenne_mm": 10,
+  "p95_mm": 25
+ },
+ "ecarts": {
+  "P015": {
+   "ext": {
+    "points": 54,
+    "median_mm": 2.0,
+    "au_dela_de_25mm": 13,
+    "moyen_mm": 96.5,
+    "p95_mm": 475.5,
+    "max_mm": 557.2
+   },
+   "led_e": {
+    "points": 47,
+    "median_mm": 0.8,
+    "au_dela_de_25mm": 2,
+    "moyen_mm": 11.6,
+    "p95_mm": 6.1,
+    "max_mm": 373.1
+   },
+   "led_i": {
+    "points": 48,
+    "median_mm": 1.9,
+    "au_dela_de_25mm": 2,
+    "moyen_mm": 14.6,
+    "p95_mm": 4.5,
+    "max_mm": 509.6
+   }
+  },
+  "P016": {
+   "ext": {
+    "points": 71,
+    "median_mm": 1.2,
+    "au_dela_de_25mm": 6,
+    "moyen_mm": 26.9,
+    "p95_mm": 268.5,
+    "max_mm": 443.4
+   },
+   "led_e": {
+    "points": 64,
+    "median_mm": 1.2,
+    "au_dela_de_25mm": 2,
+    "moyen_mm": 22.0,
+    "p95_mm": 5.1,
+    "max_mm": 1078.3
+   },
+   "led_i": {
+    "points": 64,
+    "median_mm": 1.2,
+    "au_dela_de_25mm": 3,
+    "moyen_mm": 22.3,
+    "p95_mm": 16.1,
+    "max_mm": 1006.2
+   },
+   "vit": {
+    "points": 10,
+    "median_mm": 2.3,
+    "au_dela_de_25mm": 0,
+    "moyen_mm": 2.6,
+    "p95_mm": 6.1,
+    "max_mm": 7.6
+   },
+   "flanc": {
+    "points": 29,
+    "median_mm": 2.4,
+    "au_dela_de_25mm": 0,
+    "moyen_mm": 3.7,
+    "p95_mm": 9.8,
+    "max_mm": 16.1
+   }
+  },
+  "P018": {
+   "ext": {
+    "points": 78,
+    "median_mm": 0.9,
+    "au_dela_de_25mm": 0,
+    "moyen_mm": 1.2,
+    "p95_mm": 2.9,
+    "max_mm": 10.4
+   },
+   "led_e": {
+    "points": 74,
+    "median_mm": 1.2,
+    "au_dela_de_25mm": 0,
+    "moyen_mm": 1.7,
+    "p95_mm": 5.0,
+    "max_mm": 8.0
+   },
+   "led_i": {
+    "points": 74,
+    "median_mm": 2.1,
+    "au_dela_de_25mm": 1,
+    "moyen_mm": 3.4,
+    "p95_mm": 5.8,
+    "max_mm": 79.9
+   },
+   "vit": {
+    "points": 18,
+    "median_mm": 1.9,
+    "au_dela_de_25mm": 0,
+    "moyen_mm": 2.6,
+    "p95_mm": 7.3,
+    "max_mm": 8.2
+   }
+  }
+ },
+ "forme_mm": {
+  "points": 631,
+  "median": 1.4,
+  "au_dela_de_25mm": 29,
+  "moyen_sans_ces_points": 1.8,
+  "moyen": 18.8,
+  "p95": 10.9,
+  "max": 1078.3
+ },
+ "forme_dans_la_tolerance": false,
+ "series_au_dessus_du_seuil": [
+  "P015/ext",
+  "P015/led_e",
+  "P015/led_i",
+  "P016/ext",
+  "P016/led_e",
+  "P016/led_i"
+ ],
+ "note_points_lointains": "Points à plus de 25 mm : suivi automatique accroché au logo, à l'attelage ou au décor du hall, vérifié sur les photos le 27 décembre 2026. Ils pèsent sur la moyenne et sur les séries signalées.",
+ "cotes": [
+  {
+   "cote": "Largeur de caisse",
+   "valeur": 2.509,
+   "min": 2.45,
+   "max": 2.55,
+   "source": "S008 : 2,50 m environ",
+   "ok": true
+  },
+  {
+   "cote": "Hauteur hors tout",
+   "valeur": 3.954,
+   "min": 3.85,
+   "max": 4.0,
+   "source": "S008",
+   "ok": true
+  },
+  {
+   "cote": "Pointe du nez",
+   "valeur": 8.08,
+   "min": 8.02,
+   "max": 8.14,
+   "source": "M08 : 8,08",
+   "ok": true
+  },
+  {
+   "cote": "Bout d’attelage",
+   "valeur": 8.672,
+   "min": 8.58,
+   "max": 8.74,
+   "source": "M08 : 8,66",
+   "ok": true
+  },
+  {
+   "cote": "Bas des roues, boudins compris",
+   "valeur": -0.028,
+   "min": -0.035,
+   "max": -0.02,
+   "source": "boudin ≈ 28 mm",
+   "ok": true
+  }
+ ],
+ "faces_degenerees": 0,
+ "triangles_total": 64875,
+ "triangles": {
+  "anneau": 1000,
+  "anneau_arriere": 1000,
+  "anneau_avant": 1000,
+  "attelage": 1768,
+  "baies": 240,
+  "bogie1": 3262,
+  "bogie1_essieuA": 2324,
+  "bogie1_essieuB": 2324,
+  "bogie2": 3430,
+  "bogie2_essieuA": 2324,
+  "bogie2_essieuB": 2324,
+  "caisse": 6461,
+  "carenages": 1072,
+  "dessous": 2648,
+  "feux_position": 240,
+  "int_barres": 8924,
+  "int_coque": 2951,
+  "int_details": 1225,
+  "int_lumieres": 206,
+  "int_sieges": 3068,
+  "joint_cabine": 92,
+  "masque": 2246,
+  "nez": 5628,
+  "pare_brise": 320,
+  "porte1_d_ar": 618,
+  "porte1_d_av": 536,
+  "porte1_g_ar": 536,
+  "porte1_g_av": 618,
+  "porte2_d_ar": 618,
+  "porte2_d_av": 536,
+  "porte2_g_ar": 536,
+  "porte2_g_av": 618,
+  "porte3_d_ar": 618,
+  "porte3_d_av": 536,
+  "porte3_g_ar": 536,
+  "porte3_g_av": 618,
+  "toiture": 1742,
+  "toles": 132
+ }
+}

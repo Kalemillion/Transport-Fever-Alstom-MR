@@ -1,0 +1,1174 @@
+{
+ "schema": "gpe-tf3/1",
+ "unite": "m",
+ "date": "2026-12-26",
+ "repere": "X vers le nez, Y transversal, Z = 0 au plan de roulement",
+ "statuts": [
+  "CONFIRMÉE",
+  "RECOUPÉE",
+  "MESURÉE",
+  "ESTIMÉE",
+  "HYPOTHÉTIQUE",
+  "CONTRADICTOIRE",
+  "INCONNUE"
+ ],
+ "cotes": {
+  "MR3V_MR6V": {
+   "entraxe_portes": {
+    "v": 6.0,
+    "min": 5.95,
+    "max": 6.05,
+    "statut": "CONFIRMÉE",
+    "conf": 95,
+    "methode": "Tableau officiel ; vérifié par mesure (−6,000 m) et à travers l'intercirculation (5,93 ± 0,04)",
+    "src": "S001"
+   },
+   "pas_voiture": {
+    "v": 18.0,
+    "min": 17.9,
+    "max": 18.1,
+    "statut": "RECOUPÉE",
+    "conf": 92,
+    "methode": "« Voiture ≈ 18 m » officiel ; 3 × 6 m mesuré",
+    "src": "S001"
+   },
+   "largeur": {
+    "v": 2.8,
+    "min": 2.75,
+    "max": 2.85,
+    "statut": "CONFIRMÉE",
+    "conf": 88,
+    "methode": "Valeur officielle arrondie",
+    "src": "S001"
+   },
+   "hauteur_max": {
+    "v": 4.0,
+    "min": 3.9,
+    "max": 4.0,
+    "statut": "CONFIRMÉE",
+    "conf": 85,
+    "methode": "Hauteur maximale officielle, hors pantographe déployé",
+    "src": "S001"
+   },
+   "plancher": {
+    "v": 1.1,
+    "min": 1.08,
+    "max": 1.15,
+    "statut": "CONFIRMÉE",
+    "conf": 92,
+    "methode": "Officiel ; 1,15 m lu sur photo par rapport au rail (± 5 cm)",
+    "src": "S001"
+   },
+   "caisse_interm": {
+    "v": 17.09,
+    "min": 17.0,
+    "max": 17.2,
+    "statut": "MESURÉE",
+    "conf": 80,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; 18,00 − 0,91",
+    "src": "M01"
+   },
+   "intercirc": {
+    "v": 0.91,
+    "min": 0.87,
+    "max": 0.95,
+    "statut": "MESURÉE",
+    "conf": 80,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m",
+    "src": "M01"
+   },
+   "joint_cabine": {
+    "v": 7.79,
+    "min": 7.76,
+    "max": 7.82,
+    "statut": "MESURÉE",
+    "conf": 82,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; X depuis le centre de la porte 2",
+    "src": "M01"
+   },
+   "nez": {
+    "v": 9.0,
+    "min": 8.9,
+    "max": 9.05,
+    "statut": "RECOUPÉE",
+    "conf": 82,
+    "methode": "(108 − 5 × 18) / 2 ; photo corrigée de la profondeur : 8,99 m",
+    "src": "S001+M01"
+   },
+   "attelage": {
+    "v": 9.5,
+    "min": 9.35,
+    "max": 9.75,
+    "statut": "ESTIMÉE",
+    "conf": 45,
+    "methode": "Élévation simplifiée 2019 (S005 p. 28), mise à l'échelle 12 m entre portes extrêmes ; saillie au-delà du nez 0,35 à 0,75 m",
+    "src": "S005"
+   },
+   "porte_vantaux": {
+    "v": 1.875,
+    "min": 1.86,
+    "max": 1.89,
+    "statut": "MESURÉE",
+    "conf": 85,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; largeur visible des deux vantaux",
+    "src": "M01"
+   },
+   "porte_passage": {
+    "v": 1.65,
+    "min": 1.65,
+    "max": 1.65,
+    "statut": "CONFIRMÉE",
+    "conf": 97,
+    "methode": "Passage libre officiel",
+    "src": "S001"
+   },
+   "porte_passage_h": {
+    "v": 2.0,
+    "min": 1.9,
+    "max": 2.1,
+    "statut": "ESTIMÉE",
+    "conf": 45,
+    "methode": "Hauteur visible des vantaux 2,16 m (3,257 − 1,10) moins recouvrement haut supposé de 0,16 m",
+    "src": "M01"
+   },
+   "z_bas_caisse": {
+    "v": 0.95,
+    "min": 0.92,
+    "max": 1.0,
+    "statut": "MESURÉE",
+    "conf": 60,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m",
+    "src": "M01"
+   },
+   "z_gris": {
+    "v": 1.387,
+    "min": 1.375,
+    "max": 1.4,
+    "statut": "MESURÉE",
+    "conf": 78,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m",
+    "src": "M01"
+   },
+   "z_bleu": {
+    "v": 1.928,
+    "min": 1.915,
+    "max": 1.94,
+    "statut": "MESURÉE",
+    "conf": 82,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m",
+    "src": "M01"
+   },
+   "z_vitre_bas": {
+    "v": 2.041,
+    "min": 2.03,
+    "max": 2.055,
+    "statut": "MESURÉE",
+    "conf": 82,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m",
+    "src": "M01"
+   },
+   "z_vitre_haut": {
+    "v": 3.059,
+    "min": 3.045,
+    "max": 3.075,
+    "statut": "MESURÉE",
+    "conf": 82,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m",
+    "src": "M01"
+   },
+   "z_porte_haut": {
+    "v": 3.257,
+    "min": 3.24,
+    "max": 3.275,
+    "statut": "MESURÉE",
+    "conf": 82,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m",
+    "src": "M01"
+   },
+   "z_bleu_haut": {
+    "v": 3.257,
+    "min": 3.24,
+    "max": 3.275,
+    "statut": "MESURÉE",
+    "conf": 82,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m",
+    "src": "M01"
+   },
+   "z_epaule": {
+    "v": 3.6,
+    "min": 3.52,
+    "max": 3.68,
+    "statut": "ESTIMÉE",
+    "conf": 55,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; profondeur transversale supposée 0,3 m",
+    "src": "M01"
+   },
+   "z_toit": {
+    "v": 3.68,
+    "min": 3.58,
+    "max": 3.78,
+    "statut": "ESTIMÉE",
+    "conf": 45,
+    "methode": "Interpolation épaule / CVC",
+    "src": "M01"
+   },
+   "z_nez": {
+    "v": 3.85,
+    "min": 3.73,
+    "max": 3.97,
+    "statut": "ESTIMÉE",
+    "conf": 45,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; bornes selon la profondeur supposée du sommet",
+    "src": "M01"
+   },
+   "z_cvc": {
+    "v": 3.94,
+    "min": 3.85,
+    "max": 4.0,
+    "statut": "ESTIMÉE",
+    "conf": 55,
+    "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; profondeur supposée 0,7 m, bornée par 4,00 m officiel",
+    "src": "M01"
+   },
+   "empattement": {
+    "v": 2.39,
+    "min": 2.3,
+    "max": 2.5,
+    "statut": "MESURÉE",
+    "conf": 68,
+    "methode": "Pose de caméra sur la photo CC0 P007, plan du rail proche (résidu 3,4 px) ; 2,39 m (roues proches) et 2,38 m (roues opposées)",
+    "src": "M02"
+   },
+   "bogie": {
+    "v": 6.0,
+    "min": 5.9,
+    "max": 6.1,
+    "statut": "RECOUPÉE",
+    "conf": 75,
+    "methode": "Centre de bogie sous les portes extrêmes : 5,85 m sur photo, 6,00 m sur l'élévation 2019",
+    "src": "M02+S005"
+   },
+   "panto_pied": {
+    "v": -6.45,
+    "min": -6.7,
+    "max": -6.2,
+    "statut": "MESURÉE",
+    "conf": 58,
+    "methode": "Motrice d'extrémité ; signe opposé sur la motrice intermédiaire (P005, P007). Rayon de la caméra P008 coupé avec le plan axial ; pied en partie masqué",
+    "src": "M01"
+   },
+   "panto_genou": {
+    "v": -7.85,
+    "min": -8.05,
+    "max": -7.65,
+    "statut": "MESURÉE",
+    "conf": 64,
+    "methode": "Même méthode ; Z = 5,04 m bras levé",
+    "src": "M01"
+   },
+   "panto_tete": {
+    "v": -5.55,
+    "min": -5.8,
+    "max": -5.3,
+    "statut": "MESURÉE",
+    "conf": 60,
+    "methode": "Même méthode ; Z = 6,16 m, position d’atelier",
+    "src": "M01"
+   },
+   "roue": {
+    "v": 0.86,
+    "min": 0.8,
+    "max": 0.92,
+    "statut": "ESTIMÉE",
+    "conf": 55,
+    "methode": "Pose de caméra sur la photo CC0 P007, plan du rail proche (résidu 3,4 px)",
+    "src": "M02"
+   },
+   "vitre_petite": [
+    {
+     "v": 7.475,
+     "min": 7.45,
+     "max": 7.5,
+     "statut": "MESURÉE",
+     "conf": 78,
+     "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m",
+     "src": "M01"
+    },
+    {
+     "v": 8.047,
+     "min": 8.02,
+     "max": 8.07,
+     "statut": "MESURÉE",
+     "conf": 78,
+     "methode": "Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m",
+     "src": "M01"
+    }
+   ],
+   "vitres": [
+    [
+     1.475,
+     2.775
+    ],
+    [
+     3.225,
+     4.531
+    ]
+   ],
+   "vitre_porte": [
+    0.079,
+    0.803
+   ],
+   "interieur_h": {
+    "v": 2.2,
+    "min": 2.05,
+    "max": 2.35,
+    "statut": "HYPOTHÉTIQUE",
+    "conf": 30,
+    "methode": "Épaule 3,60 − épaisseur de toit supposée 0,30 − plancher 1,10",
+    "src": "M01"
+   }
+  },
+  "MRV": {
+   "entraxe_portes": {
+    "v": 4.6,
+    "min": 4.5,
+    "max": 4.72,
+    "statut": "MESURÉE",
+    "conf": 76,
+    "methode": "Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur",
+    "src": "M03"
+   },
+   "entraxe_interc": {
+    "v": 5.78,
+    "min": 5.65,
+    "max": 5.93,
+    "statut": "MESURÉE",
+    "conf": 74,
+    "methode": "Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur ; portes de part et d'autre de l'intercirculation",
+    "src": "M03"
+   },
+   "pas_voiture": {
+    "v": 14.98,
+    "min": 14.65,
+    "max": 15.37,
+    "statut": "RECOUPÉE",
+    "conf": 82,
+    "methode": "Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur ; l'étude indique des voitures de 15 m",
+    "src": "M03+S006"
+   },
+   "largeur": {
+    "v": 2.5,
+    "min": 2.48,
+    "max": 2.52,
+    "statut": "CONFIRMÉE",
+    "conf": 95,
+    "methode": "Communiqués 2023 et 2025",
+    "src": "S008"
+   },
+   "hauteur_max": {
+    "v": 3.95,
+    "min": 3.85,
+    "max": 4.05,
+    "statut": "MESURÉE",
+    "conf": 55,
+    "methode": "Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m (dessus CVC)",
+    "src": "M03"
+   },
+   "plancher": {
+    "v": 1.1,
+    "min": 1.05,
+    "max": 1.12,
+    "statut": "RECOUPÉE",
+    "conf": 82,
+    "methode": "Wikipédia EN (1 100 mm) ; 1,11 m lu sur photo",
+    "src": "S011+M03"
+   },
+   "caisse_interm": {
+    "v": 13.96,
+    "min": 13.65,
+    "max": 14.32,
+    "statut": "RECOUPÉE",
+    "conf": 84,
+    "methode": "Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur ; l'étude L18 cote 13 950 mm",
+    "src": "M03+S007"
+   },
+   "intercirc": {
+    "v": 0.89,
+    "min": 0.86,
+    "max": 0.91,
+    "statut": "RECOUPÉE",
+    "conf": 82,
+    "methode": "Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur ; l'étude L18 cote 900 mm",
+    "src": "M03+S007"
+   },
+   "joint_cabine": {
+    "v": 7.02,
+    "min": 6.88,
+    "max": 7.18,
+    "statut": "MESURÉE",
+    "conf": 74,
+    "methode": "Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur ; X depuis le centre de la porte 2",
+    "src": "M03"
+   },
+   "nez": {
+    "v": 8.08,
+    "min": 8.02,
+    "max": 8.16,
+    "statut": "MESURÉE",
+    "conf": 82,
+    "methode": "Trois photos CC0 calées ensemble (P015, P016, P018), lèvre basse dans l'axe ; I-01 donne le même coin de lèvre (7,92 m)",
+    "src": "M08"
+   },
+   "attelage": {
+    "v": 8.66,
+    "min": 8.58,
+    "max": 8.76,
+    "statut": "MESURÉE",
+    "conf": 78,
+    "methode": "Face d'accouplement, même calage : 2 × (14,98 + 8,66) = 47,3 m, donc les 47 m officiels comptent les attelages",
+    "src": "M08"
+   },
+   "porte_vantaux": {
+    "v": 1.85,
+    "min": 1.81,
+    "max": 1.9,
+    "statut": "MESURÉE",
+    "conf": 75,
+    "methode": "Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur",
+    "src": "M03"
+   },
+   "porte_passage": {
+    "v": 1.65,
+    "min": 1.65,
+    "max": 1.65,
+    "statut": "RECOUPÉE",
+    "conf": 78,
+    "methode": "Étude L18 (1 650 mm), cohérent avec les vantaux mesurés",
+    "src": "S007"
+   },
+   "porte_passage_h": {
+    "v": 2.0,
+    "min": 1.88,
+    "max": 2.1,
+    "statut": "ESTIMÉE",
+    "conf": 38,
+    "methode": "Hauteur visible des vantaux 2,13 m moins recouvrement supposé",
+    "src": "M03"
+   },
+   "z_bas_caisse": {
+    "v": 0.94,
+    "min": 0.9,
+    "max": 0.98,
+    "statut": "MESURÉE",
+    "conf": 65,
+    "methode": "Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m",
+    "src": "M03"
+   },
+   "z_gris": {
+    "v": 1.34,
+    "min": 1.3,
+    "max": 1.38,
+    "statut": "MESURÉE",
+    "conf": 70,
+    "methode": "Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m",
+    "src": "M03"
+   },
+   "z_bleu": {
+    "v": 1.92,
+    "min": 1.88,
+    "max": 1.96,
+    "statut": "MESURÉE",
+    "conf": 72,
+    "methode": "Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m",
+    "src": "M03"
+   },
+   "z_vitre_bas": {
+    "v": 2.04,
+    "min": 2.0,
+    "max": 2.08,
+    "statut": "MESURÉE",
+    "conf": 72,
+    "methode": "Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m",
+    "src": "M03"
+   },
+   "z_vitre_haut": {
+    "v": 3.03,
+    "min": 2.98,
+    "max": 3.08,
+    "statut": "MESURÉE",
+    "conf": 72,
+    "methode": "Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m",
+    "src": "M03"
+   },
+   "z_porte_haut": {
+    "v": 3.23,
+    "min": 3.18,
+    "max": 3.28,
+    "statut": "MESURÉE",
+    "conf": 72,
+    "methode": "Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m",
+    "src": "M03"
+   },
+   "z_bleu_haut": {
+    "v": 3.34,
+    "min": 3.29,
+    "max": 3.39,
+    "statut": "MESURÉE",
+    "conf": 70,
+    "methode": "Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m",
+    "src": "M03"
+   },
+   "z_epaule": {
+    "v": 3.65,
+    "min": 3.58,
+    "max": 3.72,
+    "statut": "ESTIMÉE",
+    "conf": 55,
+    "methode": "Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m",
+    "src": "M03"
+   },
+   "z_toit": {
+    "v": 3.68,
+    "min": 3.6,
+    "max": 3.76,
+    "statut": "ESTIMÉE",
+    "conf": 45,
+    "methode": "Interpolation",
+    "src": "M03"
+   },
+   "z_nez": {
+    "v": 3.8,
+    "min": 3.7,
+    "max": 3.9,
+    "statut": "ESTIMÉE",
+    "conf": 50,
+    "methode": "Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m corrigé de la profondeur",
+    "src": "M03"
+   },
+   "z_cvc": {
+    "v": 3.93,
+    "min": 3.85,
+    "max": 4.02,
+    "statut": "ESTIMÉE",
+    "conf": 55,
+    "methode": "Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m",
+    "src": "M03"
+   },
+   "empattement": {
+    "v": 2.28,
+    "min": 2.22,
+    "max": 2.35,
+    "statut": "MESURÉE",
+    "conf": 76,
+    "methode": "I-01 : 2,27 / 2,29 / 2,31 m ; P016 : 2,27 m",
+    "src": "M03+M08"
+   },
+   "bogie_interm": {
+    "v": 4.75,
+    "min": 4.65,
+    "max": 4.85,
+    "statut": "MESURÉE",
+    "conf": 72,
+    "methode": "Vue I-01, roues ramenées à leur plan : 4,72 et 4,77 m",
+    "src": "M03"
+   },
+   "bogie_ext_avant": {
+    "v": 4.93,
+    "min": 4.85,
+    "max": 5.02,
+    "statut": "MESURÉE",
+    "conf": 80,
+    "methode": "I-01 : 4,89 m ; P016 : 4,97 m",
+    "src": "M03+M08"
+   },
+   "bogie_ext_arr": {
+    "v": -4.87,
+    "min": -4.97,
+    "max": -4.77,
+    "statut": "MESURÉE",
+    "conf": 74,
+    "methode": "Vue I-01",
+    "src": "M03"
+   },
+   "roue": {
+    "v": 0.84,
+    "min": 0.78,
+    "max": 0.88,
+    "statut": "ESTIMÉE",
+    "conf": 52,
+    "methode": "Vue I-01",
+    "src": "M03"
+   },
+   "vitre_petite_i": [
+    5.88,
+    6.46
+   ],
+   "vitres_i": [
+    [
+     1.47,
+     3.03
+    ]
+   ],
+   "vitre_petite_e": [
+    -6.62,
+    -6.03
+   ],
+   "vitres_e": [
+    [
+     -3.13,
+     -1.54
+    ],
+    [
+     1.5,
+     3.09
+    ]
+   ],
+   "vitre_cabine": [
+    6.06,
+    6.62
+   ],
+   "vitre_porte": [
+    0.08,
+    0.79
+   ],
+   "interieur_h": {
+    "v": 2.2,
+    "min": 2.05,
+    "max": 2.4,
+    "statut": "HYPOTHÉTIQUE",
+    "conf": 28,
+    "methode": "Épaule 3,65 − épaisseur de toit supposée 0,35 − plancher 1,10",
+    "src": "M03"
+   }
+  }
+ },
+ "voitures": {
+  "MR6_E": {
+   "portes": [
+    -6.0,
+    0.0,
+    6.0
+   ],
+   "arr": -8.545,
+   "av": 7.79,
+   "bogies": [
+    -6.0,
+    6.0
+   ],
+   "vitres": [
+    [
+     -4.531,
+     -3.225
+    ],
+    [
+     -2.775,
+     -1.475
+    ],
+    [
+     1.475,
+     2.775
+    ],
+    [
+     3.225,
+     4.531
+    ],
+    [
+     -8.047,
+     -7.475
+    ]
+   ],
+   "cvc": [
+    -1.0,
+    3.1
+   ],
+   "panto_sens": 1,
+   "toit_divers": [
+    {
+     "nom": "Coffret_noir",
+     "x": [
+      4.86,
+      5.99
+     ],
+     "z": 0.2,
+     "y": 1.5
+    },
+    {
+     "nom": "Antennes",
+     "x": [
+      6.3,
+      6.8
+     ],
+     "z": 0.12,
+     "y": 0.6
+    }
+   ],
+   "cabine_vitre": null,
+   "logo": [
+    7.385,
+    0.57,
+    2.28
+   ],
+   "caissons": [
+    [
+     -4.3,
+     -1.6
+    ],
+    [
+     -1.4,
+     0.3
+    ],
+    [
+     0.5,
+     2.0
+    ],
+    [
+     2.2,
+     4.4
+    ]
+   ],
+   "nez": 9.0,
+   "attelage": 9.5,
+   "largeur": 2.8,
+   "plancher": 1.1,
+   "vantaux": 1.875,
+   "passage": 1.65,
+   "vitre_porte": [
+    0.079,
+    0.803
+   ],
+   "empattement": 2.39,
+   "roue": 0.86,
+   "intercirc": 0.91,
+   "z": {
+    "bas_caisse": 0.95,
+    "gris": 1.387,
+    "bleu": 1.928,
+    "vitre_bas": 2.041,
+    "vitre_haut": 3.059,
+    "porte_haut": 3.257,
+    "bleu_haut": 3.257,
+    "epaule": 3.6,
+    "toit": 3.68,
+    "nez": 3.85,
+    "cvc": 3.94
+   },
+   "famille": "MR6",
+   "type": "E"
+  },
+  "MR6_I": {
+   "portes": [
+    -6.0,
+    0.0,
+    6.0
+   ],
+   "arr": -8.545,
+   "av": 8.545,
+   "bogies": [
+    -6.0,
+    6.0
+   ],
+   "vitres": [
+    [
+     -4.531,
+     -3.225
+    ],
+    [
+     -2.775,
+     -1.475
+    ],
+    [
+     1.475,
+     2.775
+    ],
+    [
+     3.225,
+     4.531
+    ],
+    [
+     -8.047,
+     -7.475
+    ],
+    [
+     7.475,
+     8.047
+    ]
+   ],
+   "cvc": [
+    -1.0,
+    3.1
+   ],
+   "panto_sens": -1,
+   "toit_divers": [],
+   "cabine_vitre": null,
+   "logo": null,
+   "caissons": [
+    [
+     -4.3,
+     -1.6
+    ],
+    [
+     -1.4,
+     0.3
+    ],
+    [
+     0.5,
+     2.0
+    ],
+    [
+     2.2,
+     4.4
+    ]
+   ],
+   "nez": null,
+   "attelage": null,
+   "largeur": 2.8,
+   "plancher": 1.1,
+   "vantaux": 1.875,
+   "passage": 1.65,
+   "vitre_porte": [
+    0.079,
+    0.803
+   ],
+   "empattement": 2.39,
+   "roue": 0.86,
+   "intercirc": 0.91,
+   "z": {
+    "bas_caisse": 0.95,
+    "gris": 1.387,
+    "bleu": 1.928,
+    "vitre_bas": 2.041,
+    "vitre_haut": 3.059,
+    "porte_haut": 3.257,
+    "bleu_haut": 3.257,
+    "epaule": 3.6,
+    "toit": 3.68,
+    "nez": 3.85,
+    "cvc": 3.94
+   },
+   "famille": "MR6",
+   "type": "I"
+  },
+  "MRV_E": {
+   "portes": [
+    -4.6,
+    0.0,
+    4.6
+   ],
+   "arr": -7.11,
+   "av": 7.02,
+   "bogies": [
+    -4.87,
+    4.93
+   ],
+   "vitres": [
+    [
+     -6.62,
+     -6.03
+    ],
+    [
+     -3.13,
+     -1.54
+    ],
+    [
+     1.5,
+     3.09
+    ]
+   ],
+   "cvc": [
+    -1.1,
+    2.7
+   ],
+   "cabine_vitre": [
+    6.06,
+    6.62
+   ],
+   "logo": [
+    6.855,
+    0.27,
+    2.45
+   ],
+   "toit_divers": [
+    {
+     "nom": "Coffret_toiture",
+     "x": [
+      -6.8,
+      -2.0
+     ],
+     "z": 0.22,
+     "y": 1.6
+    },
+    {
+     "nom": "Antennes",
+     "x": [
+      4.9,
+      6.0
+     ],
+     "z": 0.12,
+     "y": 0.6
+    }
+   ],
+   "caissons": [
+    [
+     -2.3,
+     0.0
+    ],
+    [
+     0.8,
+     2.6
+    ]
+   ],
+   "nez": 8.08,
+   "attelage": 8.66,
+   "largeur": 2.5,
+   "plancher": 1.1,
+   "vantaux": 1.85,
+   "passage": 1.65,
+   "vitre_porte": [
+    0.08,
+    0.79
+   ],
+   "empattement": 2.28,
+   "roue": 0.84,
+   "intercirc": 0.89,
+   "z": {
+    "bas_caisse": 0.94,
+    "gris": 1.34,
+    "bleu": 1.92,
+    "vitre_bas": 2.04,
+    "vitre_haut": 3.03,
+    "porte_haut": 3.23,
+    "bleu_haut": 3.34,
+    "epaule": 3.65,
+    "toit": 3.68,
+    "nez": 3.8,
+    "cvc": 3.93
+   },
+   "famille": "MRV",
+   "type": "E"
+  },
+  "MRV_I": {
+   "portes": [
+    -4.6,
+    0.0,
+    4.6
+   ],
+   "arr": -6.98,
+   "av": 6.98,
+   "bogies": [
+    -4.75,
+    4.75
+   ],
+   "vitres": [
+    [
+     -6.46,
+     -5.88
+    ],
+    [
+     -3.03,
+     -1.47
+    ],
+    [
+     1.47,
+     3.03
+    ],
+    [
+     5.88,
+     6.46
+    ]
+   ],
+   "cvc": [
+    -2.85,
+    0.8
+   ],
+   "cabine_vitre": null,
+   "logo": null,
+   "toit_divers": [
+    {
+     "nom": "Coffret_toiture",
+     "x": [
+      1.1,
+      3.4
+     ],
+     "z": 0.24,
+     "y": 1.6
+    },
+    {
+     "nom": "Antenne_A",
+     "x": [
+      -6.55,
+      -6.2
+     ],
+     "z": 0.12,
+     "y": 0.5
+    },
+    {
+     "nom": "Antenne_B",
+     "x": [
+      6.2,
+      6.55
+     ],
+     "z": 0.12,
+     "y": 0.5
+    }
+   ],
+   "caissons": [
+    [
+     -3.1,
+     -0.5
+    ],
+    [
+     0.0,
+     1.7
+    ],
+    [
+     1.8,
+     3.1
+    ]
+   ],
+   "nez": null,
+   "attelage": null,
+   "largeur": 2.5,
+   "plancher": 1.1,
+   "vantaux": 1.85,
+   "passage": 1.65,
+   "vitre_porte": [
+    0.08,
+    0.79
+   ],
+   "empattement": 2.28,
+   "roue": 0.84,
+   "intercirc": 0.89,
+   "z": {
+    "bas_caisse": 0.94,
+    "gris": 1.34,
+    "bleu": 1.92,
+    "vitre_bas": 2.04,
+    "vitre_haut": 3.03,
+    "porte_haut": 3.23,
+    "bleu_haut": 3.34,
+    "epaule": 3.65,
+    "toit": 3.68,
+    "nez": 3.8,
+    "cvc": 3.93
+   },
+   "famille": "MRV",
+   "type": "I"
+  }
+ },
+ "rames": {
+  "MR3V": {
+   "lignes": "16 et 17",
+   "longueur_nez_a_nez": 54.0,
+   "voitures": [
+    {
+     "role": "M30xx-1",
+     "type": "E",
+     "sens": 1,
+     "motrice": true,
+     "panto": true,
+     "x": 18.0
+    },
+    {
+     "role": "R30xx-2",
+     "type": "I",
+     "sens": 1,
+     "motrice": false,
+     "panto": false,
+     "x": 0.0
+    },
+    {
+     "role": "M30xx-3",
+     "type": "E",
+     "sens": -1,
+     "motrice": true,
+     "panto": true,
+     "x": -18.0
+    }
+   ]
+  },
+  "MR6V": {
+   "lignes": "15",
+   "longueur_nez_a_nez": 108.0,
+   "voitures": [
+    {
+     "role": "M61xx-1",
+     "type": "E",
+     "sens": 1,
+     "motrice": true,
+     "panto": true,
+     "x": 45.0
+    },
+    {
+     "role": "R61xx-2",
+     "type": "I",
+     "sens": 1,
+     "motrice": false,
+     "panto": false,
+     "x": 27.0
+    },
+    {
+     "role": "M61xx-3",
+     "type": "I",
+     "sens": 1,
+     "motrice": true,
+     "panto": true,
+     "x": 9.0
+    },
+    {
+     "role": "M61xx-4",
+     "type": "I",
+     "sens": -1,
+     "motrice": true,
+     "panto": true,
+     "x": -9.0
+    },
+    {
+     "role": "R61xx-5",
+     "type": "I",
+     "sens": -1,
+     "motrice": false,
+     "panto": false,
+     "x": -27.0
+    },
+    {
+     "role": "M61xx-6",
+     "type": "E",
+     "sens": -1,
+     "motrice": true,
+     "panto": true,
+     "x": -45.0
+    }
+   ]
+  },
+  "MRV": {
+   "lignes": "18",
+   "longueur_nez_a_nez": 46.12,
+   "voitures": [
+    {
+     "role": "M40xx-1",
+     "type": "E",
+     "sens": 1,
+     "motrice": true,
+     "panto": false,
+     "x": 14.98
+    },
+    {
+     "role": "R40xx-2",
+     "type": "I",
+     "sens": 1,
+     "motrice": false,
+     "panto": false,
+     "x": 0.0
+    },
+    {
+     "role": "M40xx-3",
+     "type": "E",
+     "sens": -1,
+     "motrice": true,
+     "panto": false,
+     "x": -14.98
+    }
+   ]
+  }
+ }
+}

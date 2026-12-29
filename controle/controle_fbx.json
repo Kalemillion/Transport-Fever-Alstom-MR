@@ -1,0 +1,254 @@
+{
+ "mr3v_extremite_lod0": {
+  "objets": 41,
+  "triangles": 13816,
+  "longueur": 17.542,
+  "attendue": 17.545,
+  "axe": "X",
+  "dims": [
+   17.542,
+   2.816,
+   6.22
+  ]
+ },
+ "mr3v_extremite_lod1": {
+  "objets": 1,
+  "triangles": 372,
+  "longueur": 17.445,
+  "attendue": 17.545,
+  "axe": "X",
+  "dims": [
+   17.445,
+   2.812,
+   3.935
+  ]
+ },
+ "mr3v_extremite_lod2": {
+  "objets": 1,
+  "triangles": 66,
+  "longueur": 17.445,
+  "attendue": 17.545,
+  "axe": "X",
+  "dims": [
+   17.445,
+   2.82,
+   3.79
+  ]
+ },
+ "mr3v_remorque_lod0": {
+  "objets": 32,
+  "triangles": 6746,
+  "longueur": 17.09,
+  "attendue": 17.09,
+  "axe": "X",
+  "dims": [
+   17.09,
+   2.816,
+   3.97
+  ]
+ },
+ "mr3v_remorque_lod1": {
+  "objets": 1,
+  "triangles": 362,
+  "longueur": 17.09,
+  "attendue": 17.09,
+  "axe": "X",
+  "dims": [
+   17.09,
+   2.812,
+   3.935
+  ]
+ },
+ "mr3v_remorque_lod2": {
+  "objets": 1,
+  "triangles": 48,
+  "longueur": 17.09,
+  "attendue": 17.09,
+  "axe": "X",
+  "dims": [
+   17.09,
+   2.82,
+   3.79
+  ]
+ },
+ "mr6v_extremite_lod0": {
+  "objets": 41,
+  "triangles": 13816,
+  "longueur": 17.542,
+  "attendue": 17.545,
+  "axe": "X",
+  "dims": [
+   17.542,
+   2.816,
+   6.22
+  ]
+ },
+ "mr6v_extremite_lod1": {
+  "objets": 1,
+  "triangles": 372,
+  "longueur": 17.445,
+  "attendue": 17.545,
+  "axe": "X",
+  "dims": [
+   17.445,
+   2.812,
+   3.935
+  ]
+ },
+ "mr6v_extremite_lod2": {
+  "objets": 1,
+  "triangles": 66,
+  "longueur": 17.445,
+  "attendue": 17.545,
+  "axe": "X",
+  "dims": [
+   17.445,
+   2.82,
+   3.79
+  ]
+ },
+ "mr6v_motrice_lod0": {
+  "objets": 34,
+  "triangles": 7082,
+  "longueur": 17.09,
+  "attendue": 17.09,
+  "axe": "X",
+  "dims": [
+   17.09,
+   2.816,
+   6.22
+  ]
+ },
+ "mr6v_motrice_lod1": {
+  "objets": 1,
+  "triangles": 362,
+  "longueur": 17.09,
+  "attendue": 17.09,
+  "axe": "X",
+  "dims": [
+   17.09,
+   2.812,
+   3.935
+  ]
+ },
+ "mr6v_motrice_lod2": {
+  "objets": 1,
+  "triangles": 48,
+  "longueur": 17.09,
+  "attendue": 17.09,
+  "axe": "X",
+  "dims": [
+   17.09,
+   2.82,
+   3.79
+  ]
+ },
+ "mr6v_remorque_lod0": {
+  "objets": 32,
+  "triangles": 6746,
+  "longueur": 17.09,
+  "attendue": 17.09,
+  "axe": "X",
+  "dims": [
+   17.09,
+   2.816,
+   3.97
+  ]
+ },
+ "mr6v_remorque_lod1": {
+  "objets": 1,
+  "triangles": 362,
+  "longueur": 17.09,
+  "attendue": 17.09,
+  "axe": "X",
+  "dims": [
+   17.09,
+   2.812,
+   3.935
+  ]
+ },
+ "mr6v_remorque_lod2": {
+  "objets": 1,
+  "triangles": 48,
+  "longueur": 17.09,
+  "attendue": 17.09,
+  "axe": "X",
+  "dims": [
+   17.09,
+   2.82,
+   3.79
+  ]
+ },
+ "mrv_extremite_lod0": {
+  "objets": 39,
+  "triangles": 12644,
+  "longueur": 15.627,
+  "attendue": 15.63,
+  "axe": "X",
+  "dims": [
+   15.627,
+   2.516,
+   3.96
+  ]
+ },
+ "mrv_extremite_lod1": {
+  "objets": 1,
+  "triangles": 336,
+  "longueur": 15.53,
+  "attendue": 15.63,
+  "axe": "X",
+  "dims": [
+   15.53,
+   2.512,
+   3.925
+  ]
+ },
+ "mrv_extremite_lod2": {
+  "objets": 1,
+  "triangles": 66,
+  "longueur": 15.53,
+  "attendue": 15.63,
+  "axe": "X",
+  "dims": [
+   15.53,
+   2.52,
+   3.78
+  ]
+ },
+ "mrv_remorque_lod0": {
+  "objets": 32,
+  "triangles": 5794,
+  "longueur": 13.96,
+  "attendue": 13.96,
+  "axe": "X",
+  "dims": [
+   13.96,
+   2.516,
+   3.96
+  ]
+ },
+ "mrv_remorque_lod1": {
+  "objets": 1,
+  "triangles": 330,
+  "longueur": 13.96,
+  "attendue": 13.96,
+  "axe": "X",
+  "dims": [
+   13.96,
+   2.512,
+   3.925
+  ]
+ },
+ "mrv_remorque_lod2": {
+  "objets": 1,
+  "triangles": 48,
+  "longueur": 13.96,
+  "attendue": 13.96,
+  "axe": "X",
+  "dims": [
+   13.96,
+   2.52,
+   3.78
+  ]
+ }
+}

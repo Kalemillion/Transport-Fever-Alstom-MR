@@ -1,0 +1,263 @@
+[
+ {
+  "slot": "motor_0",
+  "file": "motor_0_0.wav",
+  "ref": null,
+  "rel": -5.1,
+  "label": "860 Hz fixe, départ de Christ de Saclay",
+  "source": "v011.wav",
+  "start_s": 639.6
+ },
+ {
+  "slot": "motor_0",
+  "file": "motor_0_0_clean.wav",
+  "ref": null,
+  "rel": -5.1,
+  "label": "860 Hz fixe, départ de Christ de Saclay rebuilt",
+  "source": "v011.wav",
+  "start_s": 639.6
+ },
+ {
+  "slot": "motor_0",
+  "file": "motor_0_1.wav",
+  "ref": null,
+  "rel": -5.4,
+  "label": "860 Hz fixe, départ de Polytechnique",
+  "source": "v011.wav",
+  "start_s": 323.2
+ },
+ {
+  "slot": "motor_0",
+  "file": "motor_0_1_clean.wav",
+  "ref": null,
+  "rel": -5.4,
+  "label": "860 Hz fixe, départ de Polytechnique rebuilt",
+  "source": "v011.wav",
+  "start_s": 323.2
+ },
+ {
+  "slot": "motor_1",
+  "file": "motor_1_2.wav",
+  "ref": null,
+  "rel": -3.2,
+  "label": "1 190 Hz fixe, Christ de Saclay",
+  "source": "v011.wav",
+  "start_s": 647.2
+ },
+ {
+  "slot": "motor_1",
+  "file": "motor_1_2_clean.wav",
+  "ref": null,
+  "rel": -3.2,
+  "label": "1 190 Hz fixe, Christ de Saclay rebuilt",
+  "source": "v011.wav",
+  "start_s": 647.2
+ },
+ {
+  "slot": "motor_1",
+  "file": "motor_1_3.wav",
+  "ref": null,
+  "rel": -1.8,
+  "label": "1 190 Hz fixe, Polytechnique",
+  "source": "v011.wav",
+  "start_s": 331.2
+ },
+ {
+  "slot": "motor_1",
+  "file": "motor_1_3_clean.wav",
+  "ref": null,
+  "rel": -1.8,
+  "label": "1 190 Hz fixe, Polytechnique rebuilt",
+  "source": "v011.wav",
+  "start_s": 331.2
+ },
+ {
+  "slot": "motor_2",
+  "file": "motor_2_4.wav",
+  "ref": 51.0,
+  "rel": -0.2,
+  "label": "48 à 54 km/h",
+  "source": "v011.wav",
+  "start_s": 653.5
+ },
+ {
+  "slot": "motor_2",
+  "file": "motor_2_4_clean.wav",
+  "ref": 51.0,
+  "rel": -0.2,
+  "label": "48 à 54 km/h rebuilt",
+  "source": "v011.wav",
+  "start_s": 653.5
+ },
+ {
+  "slot": "motor_3",
+  "file": "motor_3_5.wav",
+  "ref": 66.0,
+  "rel": -1.4,
+  "label": "63 à 71 km/h",
+  "source": "v011.wav",
+  "start_s": 353.5
+ },
+ {
+  "slot": "motor_3",
+  "file": "motor_3_5_clean.wav",
+  "ref": 66.0,
+  "rel": -1.4,
+  "label": "63 à 71 km/h rebuilt",
+  "source": "v011.wav",
+  "start_s": 353.5
+ },
+ {
+  "slot": "motor_4",
+  "file": "motor_4_6.wav",
+  "ref": 85.0,
+  "rel": 0.0,
+  "label": "82 à 87 km/h",
+  "source": "v011.wav",
+  "start_s": 365.5
+ },
+ {
+  "slot": "motor_4",
+  "file": "motor_4_6_clean.wav",
+  "ref": 85.0,
+  "rel": 0.0,
+  "label": "82 à 87 km/h rebuilt",
+  "source": "v011.wav",
+  "start_s": 365.5
+ },
+ {
+  "slot": "ebrake_4",
+  "file": "ebrake_4_0.wav",
+  "ref": 85.0,
+  "rel": 0.0,
+  "label": "freinage, 80 à 88 km/h",
+  "source": "v011.wav",
+  "start_s": 396.5
+ },
+ {
+  "slot": "ebrake_4",
+  "file": "ebrake_4_0_clean.wav",
+  "ref": 85.0,
+  "rel": 0.0,
+  "label": "freinage, 80 à 88 km/h rebuilt",
+  "source": "v011.wav",
+  "start_s": 396.5
+ },
+ {
+  "slot": "ebrake_3",
+  "file": "ebrake_3_1.wav",
+  "ref": 52.0,
+  "rel": -0.3,
+  "label": "freinage, vers 52 km/h",
+  "source": "v011.wav",
+  "start_s": 671.0
+ },
+ {
+  "slot": "ebrake_3",
+  "file": "ebrake_3_1_clean.wav",
+  "ref": 52.0,
+  "rel": -0.3,
+  "label": "freinage, vers 52 km/h rebuilt",
+  "source": "v011.wav",
+  "start_s": 671.0
+ },
+ {
+  "slot": "ebrake_1",
+  "file": "ebrake_1_2.wav",
+  "ref": null,
+  "rel": -3.1,
+  "label": "1 190 Hz fixe au freinage",
+  "source": "v011.wav",
+  "start_s": 677.6
+ },
+ {
+  "slot": "ebrake_1",
+  "file": "ebrake_1_2_clean.wav",
+  "ref": null,
+  "rel": -3.1,
+  "label": "1 190 Hz fixe au freinage rebuilt",
+  "source": "v011.wav",
+  "start_s": 677.6
+ },
+ {
+  "slot": "ebrake_0",
+  "file": "ebrake_0_3.wav",
+  "ref": null,
+  "rel": -4.1,
+  "label": "860 Hz fixe au freinage",
+  "source": "v011.wav",
+  "start_s": 682.0
+ },
+ {
+  "slot": "ebrake_0",
+  "file": "ebrake_0_3_clean.wav",
+  "ref": null,
+  "rel": -4.1,
+  "label": "860 Hz fixe au freinage rebuilt",
+  "source": "v011.wav",
+  "start_s": 682.0
+ },
+ {
+  "slot": "run_40",
+  "file": "run_40_0.wav",
+  "ref": 42.0,
+  "rel": -5.1,
+  "label": "42 km/h, viaduc",
+  "source": "v011.wav",
+  "start_s": 433.5
+ },
+ {
+  "slot": "run_60",
+  "file": "run_60_1.wav",
+  "ref": 63.0,
+  "rel": -3.4,
+  "label": "63 km/h, viaduc",
+  "source": "v011.wav",
+  "start_s": 517.5
+ },
+ {
+  "slot": "run_95",
+  "file": "run_95_2.wav",
+  "ref": 100.0,
+  "rel": -2.0,
+  "label": "100 km/h, viaduc",
+  "source": "v011.wav",
+  "start_s": 381.0
+ },
+ {
+  "slot": "run_95",
+  "file": "run_95_3.wav",
+  "ref": 78.0,
+  "rel": 0.0,
+  "label": "78 km/h, tunnel",
+  "source": "v011.wav",
+  "start_s": 100.0
+ },
+ {
+  "slot": "standstill",
+  "file": "standstill_0.wav",
+  "ref": null,
+  "rel": 0.0,
+  "label": "arrêt, Christ de Saclay",
+  "source": "v011.wav",
+  "start_s": 623.0
+ },
+ {
+  "slot": "friction",
+  "file": "friction_0.wav",
+  "ref": null,
+  "rel": 0.0,
+  "label": "fin de freinage, Christ de Saclay",
+  "source": "v011.wav",
+  "start_s": 614.05
+ },
+ {
+  "slot": "friction",
+  "file": "friction_1.wav",
+  "ref": null,
+  "rel": -6.6,
+  "label": "fin de freinage, Massy",
+  "source": "v011.wav",
+  "start_s": 30.15
+ }
+]

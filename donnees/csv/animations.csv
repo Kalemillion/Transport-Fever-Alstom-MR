@@ -1,0 +1,8 @@
+﻿Animation_ID;Mouvement;Rames;Amplitude;Duree;Statut;Evenement_TF3
+ANI01;Ouverture et fermeture des portes;"MR3V;MR6V;MRV";Déport extérieur ≈ 0,05 à 0,08 m, puis ± 0,83 m par vantail;≈ 2,5 à 3 s;HYPOTHÉTIQUE;open_doors_left/right, close_doors_left/right, open_all_doors, close_all_doors
+ANI02;Rotation des essieux;"MR3V;MR6V;MRV";360° pour π × Ø;selon distance;CONFIRMÉE;railVehicle.config.axles
+ANI03;Orientation des bogies;"MR3V;MR6V;MRV";selon courbe;continu;CONFIRMÉE;Nœuds bogie avec essieux enfants
+ANI04;Pantographe;"MR3V;MR6V";Du replié (≤ 4,00 m) à la caténaire du jeu;fixe ou piloté;HYPOTHÉTIQUE;pantograph (transformateur personnalisé, voir guide)
+ANI05;Soufflets d’intercirculation;"MR3V;MR6V;MRV";Suivi des deux caisses;continu;HYPOTHÉTIQUE;Maillage à os + fakeBogies
+ANI06;Feux avant et arrière;"MR3V;MR6V;MRV";Inversion selon le sens;instantané;CONFIRMÉE;cabine vers +X : blanc front_forward_parts_*, rouge back_backward_parts_*
+ANI07;Voyants de porte;"MR3V;MR6V;MRV";Orange au-dessus des portes à l’intérieur (P002);clignotement inconnu;HYPOTHÉTIQUE;Même événement que les portes

@@ -1,0 +1,98 @@
+﻿Data_ID;Rame;Cle;Cote;Valeur_m;Min_m;Max_m;Statut;Confiance;Methode;Source_ID
+MR3V-032;MR3V;entraxe_portes;Entraxe des portes dans une voiture;6.0;5.95;6.05;CONFIRMÉE;95;"Tableau officiel ; vérifié par mesure (−6,000 m) et à travers l'intercirculation (5,93 ± 0,04)";S001
+MR6V-032;MR6V;entraxe_portes;Entraxe des portes dans une voiture;6.0;5.95;6.05;CONFIRMÉE;95;"Tableau officiel ; vérifié par mesure (−6,000 m) et à travers l'intercirculation (5,93 ± 0,04)";S001
+MR3V-033;MR3V;pas_voiture;Pas de voiture (origine à origine);18.0;17.9;18.1;RECOUPÉE;92;"« Voiture ≈ 18 m » officiel ; 3 × 6 m mesuré";S001
+MR6V-033;MR6V;pas_voiture;Pas de voiture (origine à origine);18.0;17.9;18.1;RECOUPÉE;92;"« Voiture ≈ 18 m » officiel ; 3 × 6 m mesuré";S001
+MR3V-034;MR3V;largeur;Largeur de caisse;2.8;2.75;2.85;CONFIRMÉE;88;Valeur officielle arrondie;S001
+MR6V-034;MR6V;largeur;Largeur de caisse;2.8;2.75;2.85;CONFIRMÉE;88;Valeur officielle arrondie;S001
+MR3V-035;MR3V;hauteur_max;Hauteur maximale au-dessus du rail;4.0;3.9;4.0;CONFIRMÉE;85;Hauteur maximale officielle, hors pantographe déployé;S001
+MR6V-035;MR6V;hauteur_max;Hauteur maximale au-dessus du rail;4.0;3.9;4.0;CONFIRMÉE;85;Hauteur maximale officielle, hors pantographe déployé;S001
+MR3V-036;MR3V;plancher;Hauteur du seuil au-dessus du rail;1.1;1.08;1.15;CONFIRMÉE;92;"Officiel ; 1,15 m lu sur photo par rapport au rail (± 5 cm)";S001
+MR6V-036;MR6V;plancher;Hauteur du seuil au-dessus du rail;1.1;1.08;1.15;CONFIRMÉE;92;"Officiel ; 1,15 m lu sur photo par rapport au rail (± 5 cm)";S001
+MR3V-037;MR3V;caisse_interm;Longueur de caisse, voiture intermédiaire;17.09;17.0;17.2;ESTIMÉE;72;"Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; 18,00 − 0,91";M01
+MR6V-037;MR6V;caisse_interm;Longueur de caisse, voiture intermédiaire;17.09;17.0;17.2;MESURÉE;80;"Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; 18,00 − 0,91";M01
+MR3V-038;MR3V;intercirc;Longueur d’intercirculation;0.91;0.87;0.95;ESTIMÉE;72;Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR6V-038;MR6V;intercirc;Longueur d’intercirculation;0.91;0.87;0.95;MESURÉE;80;Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR3V-039;MR3V;joint_cabine;Joint du carénage de nez (X local);7.79;7.76;7.82;ESTIMÉE;74;"Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; X depuis le centre de la porte 2";M01
+MR6V-039;MR6V;joint_cabine;Joint du carénage de nez (X local);7.79;7.76;7.82;MESURÉE;82;"Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; X depuis le centre de la porte 2";M01
+MR3V-040;MR3V;nez;Pointe du nez (X local);9.0;8.9;9.05;ESTIMÉE;74;"Transposé de la MR6V. (108 − 5 × 18) / 2 ; photo corrigée de la profondeur : 8,99 m";S001+M01
+MR6V-040;MR6V;nez;Pointe du nez (X local);9.0;8.9;9.05;RECOUPÉE;82;"(108 − 5 × 18) / 2 ; photo corrigée de la profondeur : 8,99 m";S001+M01
+MR3V-041;MR3V;attelage;Bout d’attelage (X local);9.5;9.35;9.75;ESTIMÉE;45;"Élévation simplifiée 2019 (S005 p. 28), mise à l'échelle 12 m entre portes extrêmes ; saillie au-delà du nez 0,35 à 0,75 m";S005
+MR6V-041;MR6V;attelage;Bout d’attelage (X local);9.5;9.35;9.75;ESTIMÉE;45;"Élévation simplifiée 2019 (S005 p. 28), mise à l'échelle 12 m entre portes extrêmes ; saillie au-delà du nez 0,35 à 0,75 m";S005
+MR3V-042;MR3V;porte_vantaux;Largeur visible des deux vantaux;1.875;1.86;1.89;ESTIMÉE;77;"Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; largeur visible des deux vantaux";M01
+MR6V-042;MR6V;porte_vantaux;Largeur visible des deux vantaux;1.875;1.86;1.89;MESURÉE;85;"Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; largeur visible des deux vantaux";M01
+MR3V-043;MR3V;porte_passage;Passage libre de porte;1.65;1.65;1.65;CONFIRMÉE;97;Passage libre officiel;S001
+MR6V-043;MR6V;porte_passage;Passage libre de porte;1.65;1.65;1.65;CONFIRMÉE;97;Passage libre officiel;S001
+MR3V-044;MR3V;porte_passage_h;Hauteur libre de porte;2.0;1.9;2.1;ESTIMÉE;37;Transposé de la MR6V. Hauteur visible des vantaux 2,16 m (3,257 − 1,10) moins recouvrement haut supposé de 0,16 m;M01
+MR6V-044;MR6V;porte_passage_h;Hauteur libre de porte;2.0;1.9;2.1;ESTIMÉE;45;Hauteur visible des vantaux 2,16 m (3,257 − 1,10) moins recouvrement haut supposé de 0,16 m;M01
+MR3V-045;MR3V;z_bas_caisse;Bas de caisse (Z);0.95;0.92;1.0;ESTIMÉE;52;Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR6V-045;MR6V;z_bas_caisse;Bas de caisse (Z);0.95;0.92;1.0;MESURÉE;60;Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR3V-046;MR3V;z_gris;Limite gris / blanc (Z);1.387;1.375;1.4;ESTIMÉE;70;Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR6V-046;MR6V;z_gris;Limite gris / blanc (Z);1.387;1.375;1.4;MESURÉE;78;Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR3V-047;MR3V;z_bleu;Limite blanc / bleu (Z);1.928;1.915;1.94;ESTIMÉE;74;Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR6V-047;MR6V;z_bleu;Limite blanc / bleu (Z);1.928;1.915;1.94;MESURÉE;82;Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR3V-048;MR3V;z_vitre_bas;Bas des baies (Z);2.041;2.03;2.055;ESTIMÉE;74;Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR6V-048;MR6V;z_vitre_bas;Bas des baies (Z);2.041;2.03;2.055;MESURÉE;82;Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR3V-049;MR3V;z_vitre_haut;Haut des baies (Z);3.059;3.045;3.075;ESTIMÉE;74;Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR6V-049;MR6V;z_vitre_haut;Haut des baies (Z);3.059;3.045;3.075;MESURÉE;82;Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR3V-050;MR3V;z_porte_haut;Haut des portes (Z);3.257;3.24;3.275;ESTIMÉE;74;Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR6V-050;MR6V;z_porte_haut;Haut des portes (Z);3.257;3.24;3.275;MESURÉE;82;Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR3V-051;MR3V;z_bleu_haut;Haut du bandeau bleu (Z);3.257;3.24;3.275;ESTIMÉE;74;Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR6V-051;MR6V;z_bleu_haut;Haut du bandeau bleu (Z);3.257;3.24;3.275;MESURÉE;82;Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR3V-052;MR3V;z_epaule;Épaule de toiture (Z);3.6;3.52;3.68;ESTIMÉE;47;"Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; profondeur transversale supposée 0,3 m";M01
+MR6V-052;MR6V;z_epaule;Épaule de toiture (Z);3.6;3.52;3.68;ESTIMÉE;55;"Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; profondeur transversale supposée 0,3 m";M01
+MR3V-053;MR3V;z_toit;Dessus de toiture nue (Z);3.68;3.58;3.78;ESTIMÉE;37;Transposé de la MR6V. Interpolation épaule / CVC;M01
+MR6V-053;MR6V;z_toit;Dessus de toiture nue (Z);3.68;3.58;3.78;ESTIMÉE;45;Interpolation épaule / CVC;M01
+MR3V-054;MR3V;z_nez;Sommet du nez (Z);3.85;3.73;3.97;ESTIMÉE;37;"Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; bornes selon la profondeur supposée du sommet";M01
+MR6V-054;MR6V;z_nez;Sommet du nez (Z);3.85;3.73;3.97;ESTIMÉE;45;"Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; bornes selon la profondeur supposée du sommet";M01
+MR3V-055;MR3V;z_cvc;Dessus de climatisation (Z);3.94;3.85;4.0;ESTIMÉE;47;"Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; profondeur supposée 0,7 m, bornée par 4,00 m officiel";M01
+MR6V-055;MR6V;z_cvc;Dessus de climatisation (Z);3.94;3.85;4.0;ESTIMÉE;55;"Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m ; profondeur supposée 0,7 m, bornée par 4,00 m officiel";M01
+MR3V-056;MR3V;empattement;Empattement de bogie;2.39;2.3;2.5;ESTIMÉE;60;"Transposé de la MR6V. Pose de caméra sur la photo CC0 P007, plan du rail proche (résidu 3,4 px) ; 2,39 m (roues proches) et 2,38 m (roues opposées)";M02
+MR6V-056;MR6V;empattement;Empattement de bogie;2.39;2.3;2.5;MESURÉE;68;"Pose de caméra sur la photo CC0 P007, plan du rail proche (résidu 3,4 px) ; 2,39 m (roues proches) et 2,38 m (roues opposées)";M02
+MR3V-057;MR3V;bogie;Centre de bogie (X local, ±);6.0;5.9;6.1;ESTIMÉE;67;Transposé de la MR6V. Centre de bogie sous les portes extrêmes : 5,85 m sur photo, 6,00 m sur l'élévation 2019;M02+S005
+MR6V-057;MR6V;bogie;Centre de bogie (X local, ±);6.0;5.9;6.1;RECOUPÉE;75;Centre de bogie sous les portes extrêmes : 5,85 m sur photo, 6,00 m sur l'élévation 2019;M02+S005
+MR3V-058;MR3V;panto_pied;Pied du pantographe (X local);-6.45;-6.7;-6.2;ESTIMÉE;50;"Transposé de la MR6V. Motrice d'extrémité ; signe opposé sur la motrice intermédiaire (P005, P007). Rayon de la caméra P008 coupé avec le plan axial ; pied en partie masqué";M01
+MR6V-058;MR6V;panto_pied;Pied du pantographe (X local);-6.45;-6.7;-6.2;MESURÉE;58;"Motrice d'extrémité ; signe opposé sur la motrice intermédiaire (P005, P007). Rayon de la caméra P008 coupé avec le plan axial ; pied en partie masqué";M01
+MR3V-059;MR3V;panto_genou;Articulation du pantographe levé (X local);-7.85;-8.05;-7.65;ESTIMÉE;56;"Transposé de la MR6V. Même méthode ; Z = 5,04 m bras levé";M01
+MR6V-059;MR6V;panto_genou;Articulation du pantographe levé (X local);-7.85;-8.05;-7.65;MESURÉE;64;"Même méthode ; Z = 5,04 m bras levé";M01
+MR3V-060;MR3V;panto_tete;Archet du pantographe levé (X local);-5.55;-5.8;-5.3;ESTIMÉE;52;"Transposé de la MR6V. Même méthode ; Z = 6,16 m, position d’atelier";M01
+MR6V-060;MR6V;panto_tete;Archet du pantographe levé (X local);-5.55;-5.8;-5.3;MESURÉE;60;"Même méthode ; Z = 6,16 m, position d’atelier";M01
+MR3V-061;MR3V;roue;Diamètre de roue;0.86;0.8;0.92;ESTIMÉE;47;Transposé de la MR6V. Pose de caméra sur la photo CC0 P007, plan du rail proche (résidu 3,4 px);M02
+MR6V-061;MR6V;roue;Diamètre de roue;0.86;0.8;0.92;ESTIMÉE;55;Pose de caméra sur la photo CC0 P007, plan du rail proche (résidu 3,4 px);M02
+MR3V-062;MR3V;vitre_petite_1;Petite baie d’about, bord 1 (X local, ±);7.475;7.45;7.5;ESTIMÉE;70;Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR6V-062;MR6V;vitre_petite_1;Petite baie d’about, bord 1 (X local, ±);7.475;7.45;7.5;MESURÉE;78;Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR3V-063;MR3V;vitre_petite_2;Petite baie d’about, bord 2 (X local, ±);8.047;8.02;8.07;ESTIMÉE;70;Transposé de la MR6V. Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR6V-063;MR6V;vitre_petite_2;Petite baie d’about, bord 2 (X local, ±);8.047;8.02;8.07;MESURÉE;78;Pose de caméra résolue sur la photo CC0 P008 (57 points, résidu 2,4 px), échelle : entraxe officiel de 6 m;M01
+MR3V-064;MR3V;interieur_h;Hauteur intérieure sous plafond;2.2;2.05;2.35;HYPOTHÉTIQUE;22;Transposé de la MR6V. Épaule 3,60 − épaisseur de toit supposée 0,30 − plancher 1,10;M01
+MR6V-064;MR6V;interieur_h;Hauteur intérieure sous plafond;2.2;2.05;2.35;HYPOTHÉTIQUE;30;Épaule 3,60 − épaisseur de toit supposée 0,30 − plancher 1,10;M01
+MRV-024;MRV;entraxe_portes;Entraxe des portes dans une voiture;4.6;4.5;4.72;MESURÉE;76;Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur;M03
+MRV-025;MRV;entraxe_interc;Entraxe des portes à travers l’intercirculation;5.78;5.65;5.93;MESURÉE;74;"Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur ; portes de part et d'autre de l'intercirculation";M03
+MRV-026;MRV;pas_voiture;Pas de voiture (origine à origine);14.98;14.65;15.37;RECOUPÉE;82;"Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur ; l'étude indique des voitures de 15 m";M03+S006
+MRV-027;MRV;largeur;Largeur de caisse;2.5;2.48;2.52;CONFIRMÉE;95;Communiqués 2023 et 2025;S008
+MRV-028;MRV;hauteur_max;Hauteur maximale au-dessus du rail;3.95;3.85;4.05;MESURÉE;55;Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m (dessus CVC);M03
+MRV-029;MRV;plancher;Hauteur du seuil au-dessus du rail;1.1;1.05;1.12;RECOUPÉE;82;"Wikipédia EN (1 100 mm) ; 1,11 m lu sur photo";S011+M03
+MRV-030;MRV;caisse_interm;Longueur de caisse, voiture intermédiaire;13.96;13.65;14.32;RECOUPÉE;84;"Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur ; l'étude L18 cote 13 950 mm";M03+S007
+MRV-031;MRV;intercirc;Longueur d’intercirculation;0.89;0.86;0.91;RECOUPÉE;82;"Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur ; l'étude L18 cote 900 mm";M03+S007
+MRV-032;MRV;joint_cabine;Joint du carénage de nez (X local);7.02;6.88;7.18;MESURÉE;74;"Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur ; X depuis le centre de la porte 2";M03
+MRV-033;MRV;nez;Pointe du nez (X local);8.08;8.02;8.16;MESURÉE;82;"Trois photos CC0 calées ensemble (P015, P016, P018), lèvre basse dans l'axe ; I-01 donne le même coin de lèvre (7,92 m)";M08
+MRV-034;MRV;attelage;Bout d’attelage (X local);8.66;8.58;8.76;MESURÉE;78;Face d'accouplement, même calage : 2 × (14,98 + 8,66) = 47,3 m, donc les 47 m officiels comptent les attelages;M08
+MRV-035;MRV;porte_vantaux;Largeur visible des deux vantaux;1.85;1.81;1.9;MESURÉE;75;Ajustement projectif 1D sur 9 portes de la vue latérale I-01 (résidu ≈ 44 mm), échelle : 47,0 m, nez corrigé de la profondeur;M03
+MRV-036;MRV;porte_passage;Passage libre de porte;1.65;1.65;1.65;RECOUPÉE;78;Étude L18 (1 650 mm), cohérent avec les vantaux mesurés;S007
+MRV-037;MRV;porte_passage_h;Hauteur libre de porte;2.0;1.88;2.1;ESTIMÉE;38;Hauteur visible des vantaux 2,13 m moins recouvrement supposé;M03
+MRV-038;MRV;z_bas_caisse;Bas de caisse (Z);0.94;0.9;0.98;MESURÉE;65;Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m;M03
+MRV-039;MRV;z_gris;Limite gris / blanc (Z);1.34;1.3;1.38;MESURÉE;70;Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m;M03
+MRV-040;MRV;z_bleu;Limite blanc / bleu (Z);1.92;1.88;1.96;MESURÉE;72;Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m;M03
+MRV-041;MRV;z_vitre_bas;Bas des baies (Z);2.04;2.0;2.08;MESURÉE;72;Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m;M03
+MRV-042;MRV;z_vitre_haut;Haut des baies (Z);3.03;2.98;3.08;MESURÉE;72;Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m;M03
+MRV-043;MRV;z_porte_haut;Haut des portes (Z);3.23;3.18;3.28;MESURÉE;72;Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m;M03
+MRV-044;MRV;z_bleu_haut;Haut du bandeau bleu (Z);3.34;3.29;3.39;MESURÉE;70;Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m;M03
+MRV-045;MRV;z_epaule;Épaule de toiture (Z);3.65;3.58;3.72;ESTIMÉE;55;Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m;M03
+MRV-046;MRV;z_toit;Dessus de toiture nue (Z);3.68;3.6;3.76;ESTIMÉE;45;Interpolation;M03
+MRV-047;MRV;z_nez;Sommet du nez (Z);3.8;3.7;3.9;ESTIMÉE;50;Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m corrigé de la profondeur;M03
+MRV-048;MRV;z_cvc;Dessus de climatisation (Z);3.93;3.85;4.02;ESTIMÉE;55;Lecture verticale sur l'orthophoto de I-01, calée sur le seuil nominal de 1,10 m;M03
+MRV-049;MRV;empattement;Empattement de bogie;2.28;2.22;2.35;MESURÉE;76;"I-01 : 2,27 / 2,29 / 2,31 m ; P016 : 2,27 m";M03+M08
+MRV-050;MRV;bogie_interm;Centre de bogie, voiture 2 (X local, ±);4.75;4.65;4.85;MESURÉE;72;Vue I-01, roues ramenées à leur plan : 4,72 et 4,77 m;M03
+MRV-051;MRV;bogie_ext_avant;Centre de bogie avant, extrémité (X local);4.93;4.85;5.02;MESURÉE;80;"I-01 : 4,89 m ; P016 : 4,97 m";M03+M08
+MRV-052;MRV;bogie_ext_arr;Centre de bogie arrière, extrémité (X local);-4.87;-4.97;-4.77;MESURÉE;74;Vue I-01;M03
+MRV-053;MRV;roue;Diamètre de roue;0.84;0.78;0.88;ESTIMÉE;52;Vue I-01;M03
+MRV-054;MRV;interieur_h;Hauteur intérieure sous plafond;2.2;2.05;2.4;HYPOTHÉTIQUE;28;Épaule 3,65 − épaisseur de toit supposée 0,35 − plancher 1,10;M03

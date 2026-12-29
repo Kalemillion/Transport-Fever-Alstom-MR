@@ -1,0 +1,56 @@
+{
+ "rame": "MR6V",
+ "longueur_nez": [
+  -53.997,
+  53.997
+ ],
+ "largeur_caisse": [
+  -1.4,
+  1.4
+ ],
+ "hauteur_sans_panto": [
+  0.62,
+  3.94
+ ],
+ "roue_bas": [
+  -0.03,
+  0.89
+ ],
+ "triangles": {
+  "MR6_extremite_panto": {
+   "lod0": 14068,
+   "lod1": 372,
+   "lod2": 66
+  },
+  "MR6_intermediaire": {
+   "lod0": 7034,
+   "lod1": 362,
+   "lod2": 48
+  },
+  "MR6_intermediaire_panto": {
+   "lod0": 7370,
+   "lod1": 362,
+   "lod2": 48
+  }
+ },
+ "objets": 244,
+ "collections": {
+  "References": 7,
+  "Body": 6,
+  "Front": 6,
+  "Roof": 6,
+  "Underframe": 6,
+  "Bogies": 12,
+  "Wheels": 72,
+  "Doors": 72,
+  "Windows": 8,
+  "Interior": 12,
+  "Intercirculation": 5,
+  "Couplers": 2,
+  "Lights": 4,
+  "Equipment": 8,
+  "Animations": 72,
+  "Collision": 6,
+  "LODs": 12
+ }
+}

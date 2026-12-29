@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-27",
+ "tolerance": {
+  "moyenne_mm": 10.0,
+  "p95_mm": 25.0,
+  "note": "Fixée pour ce contrôle. Les mêmes photos ont servi à l'ajustement : c'est un contrôle de fidélité du maillage aux relevés, pas une preuve indépendante."
+ },
+ "ecarts": {
+  "P009": {
+   "ext": {
+    "points": 52,
+    "moyen_px": 3.82,
+    "moyen_mm": 6.0,
+    "p95_mm": 14.1,
+    "max_mm": 21.0
+   },
+   "int": {
+    "points": 47,
+    "moyen_px": 2.32,
+    "moyen_mm": 3.7,
+    "p95_mm": 7.4,
+    "max_mm": 8.8
+   },
+   "vit": {
+    "points": 37,
+    "moyen_px": 2.25,
+    "moyen_mm": 3.5,
+    "p95_mm": 9.6,
+    "max_mm": 12.2
+   },
+   "ble": {
+    "points": 19,
+    "moyen_px": 10.01,
+    "moyen_mm": 15.5,
+    "p95_mm": 48.4,
+    "max_mm": 52.8
+   },
+   "acv": {
+    "points": 12,
+    "moyen_px": 2.25,
+    "moyen_mm": 3.4,
+    "p95_mm": 7.5,
+    "max_mm": 10.2
+   },
+   "cab": {
+    "points": 15,
+    "moyen_px": 1.9,
+    "moyen_mm": 3.0,
+    "p95_mm": 10.3,
+    "max_mm": 13.3
+   },
+   "flanc": {
+    "points": 11,
+    "moyen_px": 0.76,
+    "moyen_mm": 1.3,
+    "p95_mm": 4.4,
+    "max_mm": 6.0
+   }
+  },
+  "P010": {
+   "ext": {
+    "points": 57,
+    "moyen_px": 2.59,
+    "moyen_mm": 3.9,
+    "p95_mm": 13.4,
+    "max_mm": 17.9
+   },
+   "int": {
+    "points": 49,
+    "moyen_px": 2.81,
+    "moyen_mm": 4.3,
+    "p95_mm": 9.7,
+    "max_mm": 21.2
+   },
+   "vit": {
+    "points": 38,
+    "moyen_px": 2.98,
+    "moyen_mm": 4.6,
+    "p95_mm": 13.1,
+    "max_mm": 14.7
+   },
+   "ble": {
+    "points": 19,
+    "moyen_px": 3.16,
+    "moyen_mm": 4.5,
+    "p95_mm": 9.0,
+    "max_mm": 20.6
+   },
+   "acv": {
+    "points": 14,
+    "moyen_px": 2.94,
+    "moyen_mm": 4.1,
+    "p95_mm": 11.9,
+    "max_mm": 19.1
+   },
+   "cab": {
+    "points": 15,
+    "moyen_px": 2.2,
+    "moyen_mm": 3.3,
+    "p95_mm": 6.2,
+    "max_mm": 8.1
+   },
+   "flanc": {
+    "points": 12,
+    "moyen_px": 1.37,
+    "moyen_mm": 3.1,
+    "p95_mm": 7.4,
+    "max_mm": 9.1
+   }
+  },
+  "P006": {
+   "ext": {
+    "points": 29,
+    "moyen_px": 3.93,
+    "moyen_mm": 10.5,
+    "p95_mm": 26.9,
+    "max_mm": 29.4
+   },
+   "int": {
+    "points": 26,
+    "moyen_px": 3.78,
+    "moyen_mm": 10.1,
+    "p95_mm": 21.4,
+    "max_mm": 31.5
+   },
+   "vit": {
+    "points": 21,
+    "moyen_px": 3.31,
+    "moyen_mm": 8.9,
+    "p95_mm": 18.8,
+    "max_mm": 22.2
+   },
+   "ble": {
+    "points": 13,
+    "moyen_px": 5.43,
+    "moyen_mm": 13.9,
+    "p95_mm": 24.6,
+    "max_mm": 26.1
+   },
+   "acv": {
+    "points": 11,
+    "moyen_px": 0.87,
+    "moyen_mm": 2.2,
+    "p95_mm": 5.1,
+    "max_mm": 6.4
+   },
+   "cab": {
+    "points": 12,
+    "moyen_px": 2.02,
+    "moyen_mm": 5.4,
+    "p95_mm": 9.7,
+    "max_mm": 12.9
+   },
+   "flanc": {
+    "points": 9,
+    "moyen_px": 0.58,
+    "moyen_mm": 2.0,
+    "p95_mm": 5.8,
+    "max_mm": 6.3
+   }
+  },
+  "P005": {
+   "ext": {
+    "points": 22,
+    "moyen_px": 2.41,
+    "moyen_mm": 14.1,
+    "p95_mm": 26.7,
+    "max_mm": 45.1
+   },
+   "int": {
+    "points": 21,
+    "moyen_px": 3.21,
+    "moyen_mm": 18.7,
+    "p95_mm": 45.5,
+    "max_mm": 66.0
+   },
+   "vit": {
+    "points": 14,
+    "moyen_px": 0.95,
+    "moyen_mm": 5.6,
+    "p95_mm": 12.3,
+    "max_mm": 17.6
+   },
+   "ble": {
+    "points": 8,
+    "moyen_px": 0.74,
+    "moyen_mm": 4.3,
+    "p95_mm": 14.9,
+    "max_mm": 20.6
+   },
+   "acv": {
+    "points": 4,
+    "moyen_px": 2.3,
+    "moyen_mm": 13.3,
+    "p95_mm": 29.9,
+    "max_mm": 32.8
+   },
+   "flanc": {
+    "points": 14,
+    "moyen_px": 0.42,
+    "moyen_mm": 3.2,
+    "p95_mm": 9.6,
+    "max_mm": 13.4
+   }
+  },
+  "P008": {
+   "ext": {
+    "points": 16,
+    "moyen_px": 3.18,
+    "moyen_mm": 12.6,
+    "p95_mm": 24.2,
+    "max_mm": 25.1
+   },
+   "int": {
+    "points": 11,
+    "moyen_px": 3.9,
+    "moyen_mm": 15.5,
+    "p95_mm": 38.6,
+    "max_mm": 40.4
+   },
+   "vit": {
+    "points": 7,
+    "moyen_px": 1.75,
+    "moyen_mm": 6.9,
+    "p95_mm": 20.1,
+    "max_mm": 24.5
+   },
+   "ble": {
+    "points": 6,
+    "moyen_px": 5.99,
+    "moyen_mm": 23.1,
+    "p95_mm": 52.0,
+    "max_mm": 59.5
+   },
+   "acv": {
+    "points": 5,
+    "moyen_px": 4.09,
+    "moyen_mm": 15.9,
+    "p95_mm": 40.1,
+    "max_mm": 46.0
+   },
+   "flanc": {
+    "points": 43,
+    "moyen_px": 0.48,
+    "moyen_mm": 2.2,
+    "p95_mm": 4.3,
+    "max_mm": 18.3
+   }
+  }
+ },
+ "forme_mm": {
+  "points": 624,
+  "moyen": 6.1,
+  "p95": 21.2,
+  "max": 66.0
+ },
+ "forme_dans_la_tolerance": true,
+ "livree_mm": {
+  "points": 65,
+  "moyen": 11.3,
+  "p95": 40.4,
+  "max": 59.5
+ },
+ "series_au_dessus_du_seuil": [
+  "P006/ext",
+  "P006/int",
+  "P005/ext",
+  "P005/int",
+  "P005/acv",
+  "P008/ext",
+  "P008/int",
+  "P008/acv"
+ ],
+ "cotes": [
+  {
+   "cote": "Hauteur, pantographe replié",
+   "valeur": 3.988,
+   "min": 3.9,
+   "max": 4.0,
+   "source": "S001 : 4,00 m au plus",
+   "ok": true
+  },
+  {
+   "cote": "Largeur de caisse au joint blanc/bleu",
+   "valeur": 2.804,
+   "min": 2.75,
+   "max": 2.85,
+   "source": "S001",
+   "ok": true
+  },
+  {
+   "cote": "Largeur hors tout (seuils compris)",
+   "valeur": 2.808,
+   "min": 2.75,
+   "max": 2.85,
+   "source": "S001",
+   "ok": true
+  },
+  {
+   "cote": "Bout de caisse arrière",
+   "valeur": -8.545,
+   "min": -8.6,
+   "max": -8.49,
+   "source": "geometrie.py",
+   "ok": true
+  },
+  {
+   "cote": "Avant du nez, absorbeurs compris",
+   "valeur": 8.985,
+   "min": 8.9,
+   "max": 9.05,
+   "source": "geometrie.py : 9,00",
+   "ok": true
+  },
+  {
+   "cote": "Bout d’attelage",
+   "valeur": 9.69,
+   "min": 9.35,
+   "max": 9.75,
+   "source": "geometrie.py : 9,50",
+   "ok": true
+  },
+  {
+   "cote": "Bas des roues, boudins compris",
+   "valeur": -0.028,
+   "min": -0.035,
+   "max": -0.02,
+   "source": "boudin ≈ 28 mm",
+   "ok": true
+  },
+  {
+   "cote": "Point bas hors roues",
+   "valeur": 0.118,
+   "min": 0.08,
+   "max": 0.3,
+   "source": "garde au rail",
+   "ok": true
+  }
+ ],
+ "faces_degenerees": 0,
+ "triangles_total": 65124,
+ "triangles": {
+  "anneau": 896,
+  "anneau_arriere": 896,
+  "anneau_avant": 896,
+  "attelage": 1784,
+  "baies": 280,
+  "bogie-1": 5388,
+  "bogie-1.001": 5584,
+  "bogie-1_essieuA": 2068,
+  "bogie-1_essieuA.001": 2068,
+  "bogie-1_essieuB": 2068,
+  "bogie-1_essieuB.001": 2068,
+  "caisse": 10182,
+  "carenages": 2472,
+  "dessous": 4692,
+  "feux_position": 260,
+  "interieur_provisoire": 774,
+  "joint_cabine": 92,
+  "masque": 2826,
+  "nez": 7456,
+  "pantographe_leve": 1004,
+  "pantographe_replie": 1004,
+  "pare_brise": 462,
+  "porte1_d_ar": 714,
+  "porte1_d_av": 632,
+  "porte1_g_ar": 632,
+  "porte1_g_av": 714,
+  "porte2_d_ar": 714,
+  "porte2_d_av": 632,
+  "porte2_g_ar": 632,
+  "porte2_g_av": 714,
+  "porte3_d_ar": 714,
+  "porte3_d_av": 632,
+  "porte3_g_ar": 632,
+  "porte3_g_av": 714,
+  "toiture": 1600,
+  "toles_ar": 228
+ }
+}

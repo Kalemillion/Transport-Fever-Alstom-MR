@@ -1,0 +1,51 @@
+{
+ "rame": "MR3V",
+ "longueur_nez": [
+  -26.997,
+  26.997
+ ],
+ "largeur_caisse": [
+  -1.4,
+  1.4
+ ],
+ "hauteur_sans_panto": [
+  0.62,
+  3.94
+ ],
+ "roue_bas": [
+  -0.03,
+  0.89
+ ],
+ "triangles": {
+  "MR6_extremite_panto": {
+   "lod0": 14068,
+   "lod1": 372,
+   "lod2": 66
+  },
+  "MR6_intermediaire": {
+   "lod0": 7034,
+   "lod1": 362,
+   "lod2": 48
+  }
+ },
+ "objets": 129,
+ "collections": {
+  "References": 4,
+  "Body": 3,
+  "Front": 6,
+  "Roof": 3,
+  "Underframe": 3,
+  "Bogies": 6,
+  "Wheels": 36,
+  "Doors": 36,
+  "Windows": 5,
+  "Interior": 6,
+  "Intercirculation": 2,
+  "Couplers": 2,
+  "Lights": 4,
+  "Equipment": 4,
+  "Animations": 36,
+  "Collision": 3,
+  "LODs": 6
+ }
+}

@@ -1,0 +1,19 @@
+﻿Material_ID;Zone;Rames;sRGB_brut;sRGB_normalise;Hex_estime;Dispersion;PBR;Statut;Confiance;Source_ID;Reference_officielle;Avertissement
+MAT01;Bandeau supérieur bleu;"MR3V;MR6V";[79, 147, 205];[96, 170, 226];#60AAE2;[15.9, 20.4, 17.8];Laque brillante : métal 0, rugosité 0,25;ESTIMÉE;45;M05;Bleu IDFM RAL 50555 (S033, application à cette rame non confirmée);Prélevé sur photo : ce n’est pas une teinte officielle
+MAT02;Bandeau supérieur bleu;MRV;[97, 134, 205];[92, 137, 234];#5C89EA;[9.0, 7.1, 6.3];Laque brillante : métal 0, rugosité 0,25;ESTIMÉE;45;M05;Bleu IDFM RAL 50555 (S033, application à cette rame non confirmée);Prélevé sur photo : ce n’est pas une teinte officielle
+MAT03;Bande blanche;"MR3V;MR6V";[170, 177, 185];[203, 203, 203];#CBCBCB;[9.0, 11.3, 12.3];Laque brillante : métal 0, rugosité 0,30;ESTIMÉE;45;M05;Blanc RAL 9003 (S033, application non confirmée);Prélevé sur photo : ce n’est pas une teinte officielle
+MAT04;Bande blanche;MRV;[214, 199, 178];[203, 203, 203];#CBCBCB;[4.8, 6.3, 9.9];Laque brillante : métal 0, rugosité 0,30;ESTIMÉE;45;M05;Blanc RAL 9003 (S033, application non confirmée);Prélevé sur photo : ce n’est pas une teinte officielle
+MAT05;Bas de caisse gris;"MR3V;MR6V";[138, 144, 154];[166, 166, 170];#A6A6AA;[24.5, 26.6, 28.5];Laque satinée : métal 0, rugosité 0,40;ESTIMÉE;45;M05;Vif-argent IDFM, teinte RAL 9006 (S033, application non confirmée);Prélevé sur photo : ce n’est pas une teinte officielle
+MAT06;Bas de caisse gris;MRV;[154, 144, 132];[146, 147, 151];#929397;[5.5, 4.6, 9.5];Laque satinée : métal 0, rugosité 0,40;ESTIMÉE;45;M05;Vif-argent IDFM, teinte RAL 9006 (S033, application non confirmée);Prélevé sur photo : ce n’est pas une teinte officielle
+MAT07;Toiture claire;"MR3V;MR6V";[176, 182, 187];[211, 210, 206];#D3D2CE;[8.0, 11.1, 14.3];Mat : métal 0, rugosité 0,55;ESTIMÉE;45;M05;INCONNUE;Prélevé sur photo : ce n’est pas une teinte officielle
+MAT08;Toiture claire;MRV;[244, 237, 229];[232, 242, 255];#E8F2FF;[2.6, 3.4, 5.8];Mat : métal 0, rugosité 0,55;ESTIMÉE;45;M05;INCONNUE;Prélevé sur photo : ce n’est pas une teinte officielle
+MAT09;Vitrages teintés;"MR3V;MR6V;MRV";;;;;Verre : opacité 0,35, rugosité 0,03;HYPOTHÉTIQUE;30;Observation;INCONNUE;Valeurs PBR proposées, non mesurées
+MAT10;Masque noir de face avant;"MR3V;MR6V;MRV";;;;;Noir laqué : métal 0, rugosité 0,08;HYPOTHÉTIQUE;30;Observation;INCONNUE;Valeurs PBR proposées, non mesurées
+MAT11;Soufflet extérieur;"MR3V;MR6V;MRV";;;;;Élastomère noir : rugosité 0,85;HYPOTHÉTIQUE;30;Observation;INCONNUE;Valeurs PBR proposées, non mesurées
+MAT12;Sous-caisse et coffres;"MR3V;MR6V;MRV";;;;;Gris anthracite : métal 0,2, rugosité 0,60;HYPOTHÉTIQUE;30;Observation;INCONNUE;Valeurs PBR proposées, non mesurées
+MAT13;Bande de roulement;"MR3V;MR6V;MRV";;;;;Acier poli : métal 1, rugosité 0,25;HYPOTHÉTIQUE;30;Observation;INCONNUE;Valeurs PBR proposées, non mesurées
+MAT14;Tissu bleu des assises;"MR3V;MR6V;MRV";;;;;"Textile : rugosité 0,90 ; motif à recréer";HYPOTHÉTIQUE;30;Observation;INCONNUE;Valeurs PBR proposées, non mesurées
+MAT15;Assises prioritaires rouges;"MR3V;MR6V;MRV";;;;;Textile et coque laquée;HYPOTHÉTIQUE;30;Observation;INCONNUE;Valeurs PBR proposées, non mesurées
+MAT16;Assises vertes;MRV;;;;;Textile : rugosité 0,90;HYPOTHÉTIQUE;30;Observation;INCONNUE;Valeurs PBR proposées, non mesurées
+MAT17;LED avant blanches;"MR3V;MR6V;MRV";;;;;"Émissif ; température de couleur inconnue";HYPOTHÉTIQUE;30;Observation;INCONNUE;Valeurs PBR proposées, non mesurées
+MAT18;LED arrière rouges;"MR3V;MR6V;MRV";;;;;"Émissif ; rouge-orangé sur MR selon l’exposition";HYPOTHÉTIQUE;30;Observation;INCONNUE;Valeurs PBR proposées, non mesurées

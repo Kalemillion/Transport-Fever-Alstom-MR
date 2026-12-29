@@ -1,0 +1,80 @@
+{
+  "en": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "This metro has the face, the cars and the manners of the MR6V. Its shorter length takes the driverless metro to places where ridership does not call for long trains, and at a lower cost.",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "In Paris, transport has always headed for the centre. This driverless train was designed to avoid it, carrying its passengers from suburb to suburb around the capital.",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "Look for a pantograph in vain: unlike the other MR trains, this driverless metro, close in size to those of the historic Paris network, picks up its power at track level.",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "The people of the Paris region voted for the look of these metros. They also won the best seat in the house: with no driver’s cab, the view ahead belongs to the passengers."
+  },
+  "fr": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "Du MR6V, ce métro en a le visage, les voitures et les manières. Sa plus courte taille emmène le métro automatique là où la fréquentation n’impose pas de gabarits longs, et ce à moindre coût.",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "À Paris, les transports ont toujours visé le centre. Cette rame sans conducteur a été conçue pour l’éviter, et emmener ses voyageurs de banlieue en banlieue, autour de la capitale.",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "Inutile de chercher un pantographe : contrairement aux autres MR, ce métro automatique au gabarit proche du réseau parisien historique prend son courant au ras de la voie.",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "Les Franciliens ont voté pour choisir l’allure de ces métros. Ils y ont aussi gagné la meilleure place : sans cabine de conduite, la vue sur la voie appartient aux voyageurs."
+  },
+  "de": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "Diese Metro hat das Gesicht, die Wagen und die Manieren des MR6V. Dank ihrer kürzeren Länge kommt die fahrerlose Metro auch dorthin, wo das Fahrgastaufkommen keine langen Züge verlangt, und das zu geringeren Kosten.",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "In Paris strebte der Nahverkehr schon immer ins Zentrum. Dieser fahrerlose Zug wurde entwickelt, um es zu meiden und seine Fahrgäste rund um die Hauptstadt von Vorort zu Vorort zu bringen.",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "Einen Dachstromabnehmer sucht man vergeblich: Anders als die übrigen MR bezieht diese fahrerlose Metro, deren Profil dem des historischen Pariser Netzes nahekommt, ihren Strom auf Gleishöhe.",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "Die Bewohner der Region Paris haben über das Aussehen dieser Metros abgestimmt. Den besten Platz gab es dazu: Ohne Führerstand gehört der Blick nach vorn den Fahrgästen."
+  },
+  "es": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "Este metro tiene la cara, los coches y los modales del MR6V. Su menor longitud lleva el metro automático allí donde la afluencia no exige trenes largos, y a un coste menor.",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "En París, el transporte siempre ha buscado el centro. Este tren sin conductor se diseñó para evitarlo y llevar a sus viajeros de suburbio en suburbio, alrededor de la capital.",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "No busques el pantógrafo: a diferencia de los demás MR, este metro automático, de gálibo cercano al de la red histórica de París, toma la corriente a ras de vía.",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "Los habitantes de la región de París votaron el aspecto de estos metros. Y se llevaron el mejor sitio: sin cabina de conducción, la vista de la vía es de los viajeros."
+  },
+  "it": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "Questa metropolitana ha il volto, le carrozze e le maniere dell’MR6V. La sua lunghezza ridotta porta la metropolitana automatica dove l’affluenza non richiede treni lunghi, e a un costo inferiore.",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "A Parigi i trasporti hanno sempre puntato al centro. Questo treno senza conducente è stato progettato per evitarlo e portare i passeggeri di periferia in periferia, intorno alla capitale.",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "Inutile cercare il pantografo: a differenza degli altri MR, questa metropolitana automatica, dalla sagoma vicina a quella della rete storica parigina, prende la corrente a livello dei binari.",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "Gli abitanti della regione di Parigi hanno votato l’aspetto di queste metropolitane. E si sono aggiudicati il posto migliore: senza cabina di guida, la vista sui binari è dei passeggeri."
+  },
+  "nl": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "Deze metro heeft het gezicht, de rijtuigen en de manieren van de MR6V. Dankzij zijn kortere lengte komt de automatische metro ook waar de drukte geen lange treinen vereist, en dat tegen lagere kosten.",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "In Parijs was het openbaar vervoer altijd op het centrum gericht. Deze trein zonder bestuurder is ontworpen om het te mijden en zijn reizigers van voorstad naar voorstad te brengen, rond de hoofdstad.",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "Een stroomafnemer op het dak zoek je tevergeefs: anders dan de andere MR’s haalt deze automatische metro, met een profiel dat dicht bij dat van het historische Parijse net ligt, zijn stroom ter hoogte van het spoor.",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "De inwoners van de regio Parijs stemden over het uiterlijk van deze metro’s. Ze kregen er de beste plek bij: zonder stuurcabine is het uitzicht op het spoor voor de reizigers."
+  },
+  "pl": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "To metro ma twarz, wagony i maniery MR6V. Dzięki mniejszej długości metro automatyczne dociera tam, gdzie liczba pasażerów nie wymaga długich składów, i to niższym kosztem.",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "W Paryżu transport zawsze zmierzał do centrum. Ten pociąg bez maszynisty zaprojektowano tak, by je omijał i woził pasażerów z przedmieścia na przedmieście, wokół stolicy.",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "Pantografu nie ma co szukać: w odróżnieniu od innych MR to metro automatyczne, o skrajni zbliżonej do historycznej sieci paryskiej, pobiera prąd na poziomie toru.",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "Mieszkańcy regionu paryskiego wybrali wygląd tych pociągów w głosowaniu. Zyskali też najlepsze miejsce: bez kabiny maszynisty widok na tory należy do pasażerów."
+  },
+  "pt_BR": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "Este metrô tem a cara, os carros e os modos do MR6V. Seu comprimento menor leva o metrô automático aonde a demanda não exige trens longos, e a um custo mais baixo.",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "Em Paris, o transporte sempre seguiu para o centro. Este trem sem condutor foi projetado para evitá-lo e levar os passageiros de subúrbio em subúrbio, ao redor da capital.",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "Não adianta procurar o pantógrafo: ao contrário dos outros MR, este metrô automático, de gabarito próximo ao da rede histórica de Paris, recebe energia no nível da via.",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "Os moradores da região de Paris votaram no visual destes metrôs. E ganharam o melhor lugar: sem cabine de condução, a vista dos trilhos é dos passageiros."
+  },
+  "ru": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "У этого поезда метро лицо, вагоны и манеры MR6V. Благодаря меньшей длине автоматическое метро приходит туда, где пассажиропоток не требует длинных составов, и обходится дешевле.",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "В Париже транспорт всегда стремился к центру. Этот поезд без машиниста создан, чтобы его избегать и возить пассажиров из пригорода в пригород, вокруг столицы.",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "Пантограф искать бесполезно: в отличие от других MR, этот автоматический поезд метро, по габариту близкий к исторической парижской сети, получает ток на уровне пути.",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "Облик этих поездов метро жители Парижского региона выбрали голосованием. А заодно получили лучшие места: кабины машиниста нет, и вид на пути достаётся пассажирам."
+  },
+  "ja": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "顔つきも車両も走りぶりも、MR6Vそのまま。編成を短くしたことで、長い列車を必要とするほど利用者が多くない地域にも、より低い費用で自動運転のメトロを届けます。",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "パリの交通は、いつも中心部を目指してきました。この無人運転列車は中心部を避け、首都の周りを郊外から郊外へと乗客を運ぶために設計されました。",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "パンタグラフを探しても見つかりません。ほかのMRと違い、パリの歴史ある路線網に近い車体寸法を持つこの自動運転メトロは、線路の高さから電力を取ります。",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "この車両のデザインは、パリ地域の住民の投票で選ばれました。おまけに特等席も手に入りました。運転室がないので、前方の眺めは乗客のものです。"
+  },
+  "ko": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "이 지하철은 MR6V의 얼굴과 차량, 몸가짐을 그대로 지녔습니다. 길이가 더 짧아, 긴 열차가 필요할 만큼 승객이 많지 않은 곳에도 더 적은 비용으로 무인 지하철을 데려갑니다.",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "파리의 교통은 언제나 도심을 향해 왔습니다. 이 무인 열차는 도심을 피해 수도 둘레를 돌며 승객을 교외에서 교외로 실어 나르도록 설계되었습니다.",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "팬터그래프는 찾아봐야 소용없습니다. 다른 MR과 달리, 파리의 유서 깊은 노선망에 가까운 차체 규격을 지닌 이 무인 지하철은 선로 높이에서 전력을 얻습니다.",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "이 지하철의 디자인은 파리 지역 주민들의 투표로 정해졌습니다. 주민들은 가장 좋은 자리도 얻었습니다. 운전실이 없어 앞쪽 선로 풍경은 승객의 차지입니다."
+  },
+  "zh_CN": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "这款地铁拥有与MR6V相同的面孔、车厢和脾气。更短的车身让无人驾驶地铁得以驶入客流无需长编组列车的地区，而且成本更低。",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "巴黎的交通历来通向市中心。这款无人驾驶列车却是为避开市中心而设计的：它环绕首都，载着乘客从一个郊区前往另一个郊区。",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "别找受电弓了：与其他MR不同，这款无人驾驶地铁的车体尺寸接近巴黎历史悠久的地铁网络，并在轨道高度取电。",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "这些地铁列车的外观由巴黎大区居民投票选出。他们还赢得了最佳座位：车上没有驾驶室，前方轨道的风景全归乘客。"
+  },
+  "zh_TW": {
+    "VEHICLE_TRAIN_MR3V_DESCRIPTION": "這款地鐵擁有與MR6V相同的面孔、車廂和脾氣。更短的車身讓無人駕駛地鐵得以駛入客流無需長編組列車的地區，而且成本更低。",
+    "VEHICLE_TRAIN_MR6V_DESCRIPTION": "巴黎的交通歷來通向市中心。這款無人駕駛列車卻是為避開市中心而設計的：它環繞首都，載著乘客從一個郊區前往另一個郊區。",
+    "VEHICLE_TRAIN_MRV_DESCRIPTION": "別找集電弓了：與其他MR不同，這款無人駕駛地鐵的車體尺寸接近巴黎歷史悠久的地鐵路網，並在軌道高度取電。",
+    "VEHICLE_TRAIN_METROPOLIS_DESCRIPTION": "這些地鐵列車的外觀由巴黎大區居民投票選出。他們還贏得了最佳座位：車上沒有駕駛室，前方軌道的風景全歸乘客。"
+  }
+}

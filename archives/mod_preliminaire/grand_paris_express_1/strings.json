@@ -1,0 +1,38 @@
+{
+    "fr": {
+        "mr3v_name": "MR3V – Grand Paris Express, lignes 16 et 17",
+        "mr6v_name": "MR6V – Grand Paris Express, ligne 15",
+        "mrv_name": "MRV – Grand Paris Express, ligne 18",
+        "mr3v_desc": "Rame automatique de 3 voitures : 54 m, 500 voyageurs, 110 km/h, caténaire 1 500 V.",
+        "mr6v_desc": "Rame automatique de 6 voitures : 108 m, 1 000 voyageurs, 110 km/h, caténaire 1 500 V.",
+        "mrv_desc": "Rame automatique de 3 voitures : 47 m, 350 voyageurs, 100 km/h, troisième rail 1 500 V.",
+        "mr_extremite_name": "MR3V/MR6V : motrice d’extrémité",
+        "mr_extremite_desc": "Vendue seulement en rame complète.",
+        "mr_motrice_name": "MR6V : motrice intermédiaire",
+        "mr_motrice_desc": "Vendue seulement en rame complète.",
+        "mr_remorque_name": "MR3V/MR6V : remorque",
+        "mr_remorque_desc": "Vendue seulement en rame complète.",
+        "mrv_extremite_name": "MRV : motrice d’extrémité",
+        "mrv_extremite_desc": "Vendue seulement en rame complète.",
+        "mrv_remorque_name": "MRV : remorque",
+        "mrv_remorque_desc": "Vendue seulement en rame complète."
+    },
+    "en": {
+        "mr3v_name": "MR3V – Grand Paris Express, lines 16 and 17",
+        "mr6v_name": "MR6V – Grand Paris Express, line 15",
+        "mrv_name": "MRV – Grand Paris Express, line 18",
+        "mr3v_desc": "Driverless 3-car train: 54 m, 500 passengers, 110 km/h, 1,500 V overhead line.",
+        "mr6v_desc": "Driverless 6-car train: 108 m, 1,000 passengers, 110 km/h, 1,500 V overhead line.",
+        "mrv_desc": "Driverless 3-car train: 47 m, 350 passengers, 100 km/h, 1,500 V third rail.",
+        "mr_extremite_name": "MR3V/MR6V end motor car",
+        "mr_extremite_desc": "Sold only as a full set.",
+        "mr_motrice_name": "MR6V intermediate motor car",
+        "mr_motrice_desc": "Sold only as a full set.",
+        "mr_remorque_name": "MR3V/MR6V trailer",
+        "mr_remorque_desc": "Sold only as a full set.",
+        "mrv_extremite_name": "MRV end motor car",
+        "mrv_extremite_desc": "Sold only as a full set.",
+        "mrv_remorque_name": "MRV trailer",
+        "mrv_remorque_desc": "Sold only as a full set."
+    }
+}

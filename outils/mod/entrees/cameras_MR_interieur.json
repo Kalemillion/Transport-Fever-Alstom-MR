@@ -1,0 +1,63 @@
+{
+ "note": "Caméras des photos intérieures CC0 P002, P003, P004 (05_MR6V/Interior). Repère photo : origine au centre de la porte 2 de la motrice d'extrémité, x vers l'intercirculation, y à gauche ; repère de la voiture = (-x, -y). z depuis le rail, plancher à 1,10 m.",
+ "cameras": {
+  "P002": {
+   "taille": [
+    3000,
+    2250
+   ],
+   "focale_px": 2129.4,
+   "position": [
+    -3.2781,
+    0.3091,
+    2.4339
+   ],
+   "lacet_tangage_roulis_deg": [
+    -5.232,
+    -7.539,
+    -0.733
+   ],
+   "distorsion": -0.2162,
+   "ecart_px": 3.7
+  },
+  "P003": {
+   "taille": [
+    3000,
+    2250
+   ],
+   "focale_px": 2182.9,
+   "position": [
+    -6.2458,
+    -0.8429,
+    2.515
+   ],
+   "lacet_tangage_roulis_deg": [
+    20.454,
+    -8.323,
+    -0.277
+   ],
+   "distorsion": -0.015,
+   "ecart_px": 6.0
+  },
+  "P004": {
+   "taille": [
+    3000,
+    2250
+   ],
+   "focale_px": 2590.2,
+   "position": [
+    1.2264,
+    -1.2312,
+    2.3733
+   ],
+   "lacet_tangage_roulis_deg": [
+    51.02,
+    -10.728,
+    0.22
+   ],
+   "distorsion": -0.0017,
+   "ecart_px": 5.9,
+   "note": "calée sur la travée voisine, puis décalée de 6 m : la rangée bleue de gauche, suivie des sièges d'about, est celle de l'arrière"
+  }
+ }
+}
